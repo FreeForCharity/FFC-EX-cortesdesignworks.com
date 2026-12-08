@@ -1,0 +1,38 @@
+[
+  {
+    "baseline": "baseline-desktop-home.png",
+    "preview": "preview-desktop-home.png",
+    "width": 1440,
+    "height": 900,
+    "differentPixels": 0,
+    "baselineSha256": "e26e73f729f2e4071c067036ac1b385a89563f05a05501e1094ef0e30b08f61a",
+    "previewSha256": "e26e73f729f2e4071c067036ac1b385a89563f05a05501e1094ef0e30b08f61a"
+  },
+  {
+    "baseline": "baseline-desktop-portfolio.png",
+    "preview": "preview-desktop-portfolio.png",
+    "width": 1440,
+    "height": 900,
+    "differentPixels": 0,
+    "baselineSha256": "f2ead3b5457962e81858208d5347bff2ce9b927addcddf143501b4b5dedcd0e1",
+    "previewSha256": "f2ead3b5457962e81858208d5347bff2ce9b927addcddf143501b4b5dedcd0e1"
+  },
+  {
+    "baseline": "baseline-mobile-home.png",
+    "preview": "preview-mobile-home.png",
+    "width": 390,
+    "height": 844,
+    "differentPixels": 0,
+    "baselineSha256": "d4f9d3ebafeb12fa7ff31ddbc91855e2b908f9c1069e50bc3db204e9c29c9478",
+    "previewSha256": "d4f9d3ebafeb12fa7ff31ddbc91855e2b908f9c1069e50bc3db204e9c29c9478"
+  },
+  {
+    "baseline": "baseline-tablet-home.png",
+    "preview": "preview-tablet-home.png",
+    "width": 768,
+    "height": 1024,
+    "differentPixels": 0,
+    "baselineSha256": "fa8dea2842b7eec6a7d16e4e305cceb8011006b22957a186e358c1894646edd4",
+    "previewSha256": "fa8dea2842b7eec6a7d16e4e305cceb8011006b22957a186e358c1894646edd4"
+  }
+]
