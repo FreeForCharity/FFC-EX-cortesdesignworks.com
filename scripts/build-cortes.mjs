@@ -3,7 +3,7 @@ import { cp, mkdir, readFile, rm } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 
 const source = new URL('../cortes/site/', import.meta.url)
-const output = new URL('../build/cortes/', import.meta.url)
+const output = new URL('../out/', import.meta.url)
 const inventory = new URL('../cortes/evidence/assets.json', import.meta.url)
 const assets = JSON.parse(await readFile(inventory, 'utf8'))
 

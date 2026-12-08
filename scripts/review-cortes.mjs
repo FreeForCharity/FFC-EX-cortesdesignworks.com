@@ -2,9 +2,9 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { chromium } from '@playwright/test'
 
-const base = new URL(process.argv[2] || 'http://127.0.0.1:8788/cortes/')
+const base = new URL(process.argv[2] || 'http://127.0.0.1:8788/')
 const source = new URL('https://cortesdesignworks.com/')
-const output = new URL('../cortes/evidence/browser/', import.meta.url)
+const output = new URL('../cortes/evidence/full-page/', import.meta.url)
 await mkdir(output, { recursive: true })
 const inventory = JSON.parse(await readFile(new URL('../routes.json', output), 'utf8'))
 const pages = inventory.filter((row) => row.status === 200 && !row.path.includes('?'))
@@ -16,7 +16,10 @@ for (const [device, [width, height]] of Object.entries(widths)) {
   for (const side of ['baseline', 'preview'].filter(
     (name) => !process.argv[3] || process.argv[3] === 'both' || process.argv[3] === name
   )) {
-    const browser = await chromium.launch({ args: ['--single-process', '--in-process-gpu'] })
+    const browser = await chromium.launch({
+      executablePath: process.env.CHROMIUM_PATH,
+      args: ['--single-process', '--in-process-gpu'],
+    })
     try {
       const context = await browser.newContext({
         viewport: { width, height },
@@ -76,16 +79,36 @@ for (const [device, [width, height]] of Object.entries(widths)) {
           record.links = await page
             .locator('a[href]')
             .evaluateAll((links) => [...new Set(links.map((link) => link.getAttribute('href')))])
-          if (path === '/' || (path === '/portfolio/' && device === 'desktop')) {
-            const slug = path === '/' ? 'home' : 'portfolio'
-            const file = new URL(`${side}-${device}-${slug}.png`, output)
-            await writeFile(file, await page.screenshot({ animations: 'disabled', timeout: 45000 }))
-          }
+          const slug = path.split('/').filter(Boolean).join('-') || 'home'
+          const file = new URL(`${side}-${device}-${slug}.jpg`, output)
+          await page.evaluate(async () => {
+            for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight) {
+              window.scrollTo({ top: y, behavior: 'instant' })
+              await new Promise(requestAnimationFrame)
+            }
+            window.scrollTo({ top: 0, behavior: 'instant' })
+            await Promise.all([...document.images].map((image) => image.decode().catch(() => {})))
+            await document.fonts.ready
+          })
+          await writeFile(
+            file,
+            await page.screenshot({
+              fullPage: true,
+              type: 'jpeg',
+              quality: 82,
+              animations: 'disabled',
+              timeout: 45000,
+            })
+          )
           if (path === '/' && device !== 'desktop') {
             const toggle = page.locator('.mobile_menu_bar').first()
             if (await toggle.isVisible()) {
               await toggle.click({ timeout: 20000 })
               await page.locator('.et_mobile_menu:visible').first().waitFor({ timeout: 20000 })
+              await writeFile(
+                new URL(`${side}-${device}-menu.png`, output),
+                await page.screenshot()
+              )
               record.mobileMenuOpened = true
             }
           }
@@ -107,7 +130,10 @@ for (const [device, [width, height]] of Object.entries(widths)) {
         else results[existing] = record
         if (
           side === 'preview' &&
-          (record.status !== 200 || record.blocked.length || record.errors.length)
+          (record.status !== 200 ||
+            record.blocked.length ||
+            record.failures.length ||
+            record.errors.length)
         ) {
           process.exitCode = 1
         }

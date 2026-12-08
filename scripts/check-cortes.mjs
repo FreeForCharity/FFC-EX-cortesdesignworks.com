@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto'
-import { readFile } from 'node:fs/promises'
+import { readdir, readFile } from 'node:fs/promises'
 
-const base = new URL(process.argv[2] || 'http://127.0.0.1:8788/cortes/')
+const base = new URL(process.argv[2] || 'http://127.0.0.1:8788/')
 const evidence = new URL('../cortes/evidence/', import.meta.url)
 const inventory = async (name) => JSON.parse(await readFile(new URL(name, evidence), 'utf8'))
 const assets = []
@@ -16,8 +16,12 @@ const routes = []
 for (const { path, title, status } of await inventory('routes.json')) {
   if (path.includes('?') || status !== 200) continue
   const response = await fetch(new URL(path.slice(1), base))
-  const matches = (await response.text()).includes(`<title>${title}</title>`)
-  routes.push({ path, status: response.status, matchesTitle: matches })
+  const html = await response.text()
+  const legacyEndpoints = [
+    ...new Set(html.match(/(?:wp-comments-post\.php|wp-admin\/|wp-json\/)/gi) || []),
+  ]
+  const matches = html.includes(`<title>${title}</title>`)
+  routes.push({ path, status: response.status, matchesTitle: matches, legacyEndpoints })
 }
 const attachments = []
 for (const item of await inventory('attachments.json')) {
@@ -31,7 +35,7 @@ for (const item of await inventory('attachments.json')) {
 }
 const links = []
 const destinations = new Set()
-for (const row of await inventory('browser/preview-desktop.json')) {
+for (const row of await inventory('full-page/preview-desktop.json')) {
   const url = new URL(row.path.slice(1), base)
   for (const href of row.links || []) {
     if (href && href !== '#') destinations.add(new URL(href, url).href)
@@ -54,12 +58,26 @@ for (const destination of destinations) {
     ...(url.hash && { fragmentFound: body.includes(`id="${url.hash.slice(1)}"`) }),
   })
 }
-console.log(JSON.stringify({ routes, links, attachments, assets }, null, 2))
+const output = new URL('../out/', import.meta.url)
+const references = []
+for (const file of (await readdir(output, { recursive: true })).sort()) {
+  if (!/\.(?:html|css|js|xml|txt)$/i.test(file)) continue
+  const body = await readFile(new URL(file, output), 'utf8')
+  const tokens = [
+    ...new Set(
+      body.match(
+        /(?:cortesdesignworks\.com|b3959862\.assetcdn\.net|wp-admin\/|wp-json\/|wp-comments-post\.php|xmlrpc\.php)/gi
+      ) || []
+    ),
+  ]
+  if (tokens.length) references.push({ file, tokens })
+}
+console.log(JSON.stringify({ routes, links, attachments, assets, references }, null, 2))
 if (
   links.some((link) => link.status >= 400 || link.fragmentFound === false) ||
   attachments.some((item) => item.status !== 200 || !item.matches) ||
   assets.some((a) => a.status !== 200 || a.expected !== a.served) ||
-  routes.some((r) => r.status !== 200 || !r.matchesTitle)
+  routes.some((r) => r.status !== 200 || !r.matchesTitle || r.legacyEndpoints.length)
 ) {
   process.exitCode = 1
 }
