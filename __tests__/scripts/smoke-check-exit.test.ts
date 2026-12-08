@@ -146,6 +146,7 @@ const ROUTES: Record<string, { type: string; body: string }> = {
  * retry branch of fetchWithRetry can be exercised. Reset per test.
  */
 const failuresRemaining = new Map<string, number>()
+let retryResponseAt: number | undefined
 
 /**
  * Serves a home page that is 200 but satisfies none of the content
@@ -180,6 +181,7 @@ function startKeepAliveServer(): Promise<Server> {
         Connection: 'keep-alive',
         'Keep-Alive': 'timeout=120',
       })
+      retryResponseAt = Date.now()
       res.end('x'.repeat(200_000))
       return
     }
@@ -233,14 +235,14 @@ type Outcome = {
   code: number | null
   signal: NodeJS.Signals | null
   timedOut: boolean
-  elapsedMs: number
+  summaryToExitMs: number | null
   stdout: string
   stderr: string
 }
 
 function runSmokeCheck(baseUrl: string): Promise<Outcome> {
   return new Promise((resolve) => {
-    const started = Date.now()
+    let summaryAt: number | undefined
     // Piped, not ignored: a pipe is what a CI runner gives this process, and
     // it is the reason exiting without flushing truncates output. Reading
     // them here also lets the stderr test below assert on the failure
@@ -248,7 +250,10 @@ function runSmokeCheck(baseUrl: string): Promise<Outcome> {
     const child = spawn('node', [SCRIPT, baseUrl], { stdio: ['ignore', 'pipe', 'pipe'] })
     let stdout = ''
     let stderr = ''
-    child.stdout.on('data', (chunk) => (stdout += chunk))
+    child.stdout.on('data', (chunk) => {
+      stdout += chunk
+      if (summaryAt === undefined && /\d+\/\d+ checks passed/.test(stdout)) summaryAt = Date.now()
+    })
     child.stderr.on('data', (chunk) => (stderr += chunk))
 
     const timer = setTimeout(() => {
@@ -257,7 +262,7 @@ function runSmokeCheck(baseUrl: string): Promise<Outcome> {
         code: null,
         signal: 'SIGKILL',
         timedOut: true,
-        elapsedMs: Date.now() - started,
+        summaryToExitMs: null,
         stdout,
         stderr,
       })
@@ -265,7 +270,14 @@ function runSmokeCheck(baseUrl: string): Promise<Outcome> {
 
     child.on('close', (code, signal) => {
       clearTimeout(timer)
-      resolve({ code, signal, timedOut: false, elapsedMs: Date.now() - started, stdout, stderr })
+      resolve({
+        code,
+        signal,
+        timedOut: false,
+        summaryToExitMs: summaryAt === undefined ? null : Date.now() - summaryAt,
+        stdout,
+        stderr,
+      })
     })
   })
 }
@@ -301,46 +313,27 @@ describe('smoke-check process exit', () => {
       // have quietly stopped covering the bug.
       expect(outcome.code).toBe(0)
 
-      // PROMPTLY, not merely eventually. Against this fixture the numbers are
-      // stable and far apart -- measured over three runs each:
-      //
-      //   with the fix     195ms  217ms  188ms
-      //   without it      8231ms 8257ms 8255ms
-      //
-      // so 3s leaves ~15x headroom above the good case and still sits well
-      // under the bad one. Note the unfixed script does exit here, after
-      // ~8.25s: the five-minute CI hang is the same unread-body mechanism
-      // against a server advertising a far longer keep-alive. Asserting only
-      // "it terminated" would therefore pass on the broken code, which is
-      // exactly what an earlier draft of this test did.
-      expect(outcome.elapsedMs).toBeLessThan(3_000)
+      // The regression holds the process open after the summary is printed.
+      expect(outcome.summaryToExitMs).toBeLessThan(3_000)
     },
     EXIT_BUDGET_MS + 15_000
   )
 
-  // Retrying must not add time beyond the delay it asks for. The script
-  // waits RETRY_DELAY_MS (5s) between attempts, so one forced 503 puts the
-  // floor at ~5s; measured, the whole run takes ~5.17s.
-  //
-  // WHAT THIS DOES *NOT* PROVE. The retry branch also releases the body of
-  // the response it discards, and this test cannot see that: measured over
-  // two runs each, with the release 5169/5177ms and without it 5192/5167ms —
-  // no difference. A later request on the same connection pool appears to
-  // clean the abandoned socket up, so only the bodies left unread at the
-  // very END of the run (the icons, the favicon) ever held the process open.
-  // The release on the retry path is defence in depth against a case this
-  // fixture does not produce, not a measured fix, and it is described that
-  // way rather than counted as covered.
+  // Start at the actual 503 so process startup and earlier HTTP probes are
+  // outside the retry budget. The end includes both the retry and exit.
   it(
     'does not add time beyond the retry delay it asks for',
     async () => {
+      retryResponseAt = undefined
       failuresRemaining.set('/android-chrome-512x512.png', 1)
 
       const outcome = await runSmokeCheck(baseUrl)
 
       expect(outcome.timedOut).toBe(false)
       expect(outcome.code).toBe(0)
-      expect(outcome.elapsedMs).toBeLessThan(8_000)
+      if (retryResponseAt === undefined) throw new Error('The fixture did not serve the forced 503')
+      expect(Date.now() - retryResponseAt).toBeLessThan(8_000)
+      expect(outcome.summaryToExitMs).toBeLessThan(3_000)
     },
     EXIT_BUDGET_MS + 15_000
   )

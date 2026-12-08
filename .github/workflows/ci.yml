@@ -69,7 +69,7 @@ jobs:
           path: coverage/
           retention-days: 7
 
-      - name: Build Next.js site
+      - name: Build static site
         run: pnpm run build
         # Note: Do NOT set NEXT_PUBLIC_BASE_PATH here
         # The basePath is only needed for actual GitHub Pages deployment (in deploy.yml)
@@ -80,9 +80,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: build-output
-          path: |
-            .next/
-            out/
+          path: out/
           include-hidden-files: true
           retention-days: 7
 
@@ -116,6 +114,7 @@ jobs:
         uses: actions/download-artifact@v8
         with:
           name: build-output
+          path: out/
 
       - name: Cache Playwright browsers
         uses: actions/cache@v6
@@ -163,7 +162,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Build Next.js site
+      - name: Build static site
         run: pnpm run build
         # Keep this build base-path-free like build-and-unit so the local
         # link-check server can resolve clean URLs the same way GitHub Pages does.

@@ -16,3 +16,6 @@
 *.mp3 binary
 *.mp4 binary
 *.webm binary
+
+# Preserve exact upstream bytes, including vendor line endings.
+cortes/site/assets/** -text whitespace=cr-at-eol

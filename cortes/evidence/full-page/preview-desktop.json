@@ -1,0 +1,329 @@
+[
+  {
+    "path": "/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789"
+    ],
+    "status": 200,
+    "title": "Home | Cortes Design Works",
+    "visibleText": "5a6dd9523f706708562a401534039945ec5ed190096003bdd1efafcdefa901b7",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "./",
+      "services/",
+      "portfolio/",
+      "testimonials/",
+      "contact/"
+    ],
+    "servicesClick": "/services/"
+  },
+  {
+    "path": "/services/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789"
+    ],
+    "status": 200,
+    "title": "Services | Cortes Design Works",
+    "visibleText": "7636ec76a74a85ff4044030b3bd2f7d8919366e494322b4e855e69df694e8b41",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/services/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "../",
+      "./",
+      "../portfolio/",
+      "../testimonials/",
+      "../contact/"
+    ]
+  },
+  {
+    "path": "/portfolio/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789"
+    ],
+    "status": 200,
+    "title": "Portfolio | Cortes Design Works",
+    "visibleText": "cd9bc30f4e958e901246d152fc9f942efa4b3eb8614718455c89648c81facf6c",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/portfolio/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "../",
+      "../services/",
+      "./",
+      "../testimonials/",
+      "../contact/"
+    ]
+  },
+  {
+    "path": "/testimonials/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789"
+    ],
+    "status": 200,
+    "title": "Testimonials | Cortes Design Works",
+    "visibleText": "4d371863cbc3689554b1e08ed784718d2af66978a16b88feb5017d1b95df384f",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/testimonials/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "../",
+      "../services/",
+      "../portfolio/",
+      "./",
+      "../contact/"
+    ]
+  },
+  {
+    "path": "/contact/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789"
+    ],
+    "status": 200,
+    "title": "Contact | Cortes Design Works",
+    "visibleText": "348cc8301f6bb1574b562f2f9b7f6f44614da817ba54f614cad1278619e17e8b",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/contact/"
+      ],
+      [
+        "post",
+        "/contact/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "../",
+      "../services/",
+      "../portfolio/",
+      "../testimonials/",
+      "./",
+      "mailto:hello@divi.com"
+    ]
+  },
+  {
+    "path": "/hub/",
+    "blocked": [],
+    "failures": [
+      [
+        404,
+        "/hub/"
+      ]
+    ],
+    "errors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "hosts": [
+      "127.0.0.1:8789"
+    ],
+    "status": 404,
+    "title": "",
+    "visibleText": "7689f0be0d5f9651971ecb40ba64c23d9ff8f940cfcfcec57de338869fbf15c3",
+    "forms": [],
+    "links": []
+  },
+  {
+    "path": "/sample-page/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789"
+    ],
+    "status": 200,
+    "title": "Sample Page | Cortes Design Works",
+    "visibleText": "8ca6c694572fe2208724c561eb058a2d094315b37261872e730c894a2e5adea4",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/sample-page/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "../",
+      "../services/",
+      "../portfolio/",
+      "../testimonials/",
+      "../contact/",
+      "../wp-admin/"
+    ]
+  },
+  {
+    "path": "/2025/03/13/hello-world/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789",
+      "secure.gravatar.com"
+    ],
+    "status": 200,
+    "title": "Hello world! | Cortes Design Works",
+    "visibleText": "4765ccfc7031cdea1ddf7b0b0a80b1c283ea3340d2c5cefaad6c1ad187ebd2f2",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/2025/03/13/hello-world/"
+      ],
+      [
+        "post",
+        "/2025/03/13/hello-world/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "../../../../",
+      "../../../../services/",
+      "../../../../portfolio/",
+      "../../../../testimonials/",
+      "../../../../contact/",
+      "../../../../category/uncategorized/",
+      "./#respond",
+      "../../../../author/admin/",
+      "https://wordpress.org/",
+      "https://gravatar.com/",
+      "./?replytocom=1#respond"
+    ]
+  },
+  {
+    "path": "/category/uncategorized/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789"
+    ],
+    "status": 200,
+    "title": "Uncategorized | Cortes Design Works",
+    "visibleText": "e0e050cbbe82bc897a7b5b900f592dc32156446cb7d9aa0fc568d1cc06b1dcaf",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/category/uncategorized/"
+      ],
+      [
+        "post",
+        "/category/uncategorized/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "../../",
+      "../../services/",
+      "../../portfolio/",
+      "../../testimonials/",
+      "../../contact/",
+      "../../2025/03/13/hello-world/",
+      "./"
+    ]
+  },
+  {
+    "path": "/author/admin/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "127.0.0.1:8789",
+      "secure.gravatar.com"
+    ],
+    "status": 200,
+    "title": "admin | Cortes Design Works",
+    "visibleText": "70d1a46e4d34aa53d09e39791cab22472f21cb39e40ae6f30dd14a9218d6ee14",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/author/admin/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "../../",
+      "../../services/",
+      "../../portfolio/",
+      "../../testimonials/",
+      "../../contact/",
+      "../../2025/03/13/hello-world/",
+      "../../category/uncategorized/"
+    ]
+  }
+]
