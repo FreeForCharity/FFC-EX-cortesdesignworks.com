@@ -1,0 +1,49 @@
+
+#branda-cookie-notice {
+	color: #fff;
+	background-color: rgba( 0, 133, 186, 1 );
+}
+#branda-cookie-notice a,
+#branda-cookie-notice a:link {
+	color: #ffffff;
+}
+#branda-cookie-notice a:visited {
+	color: #ffffff;
+}
+#branda-cookie-notice a:hover {
+	color: #ffffff;
+}
+#branda-cookie-notice a:active {
+	color: #ffffff;
+}
+#branda-cookie-notice a:focus {
+	color: #ffffff;
+}
+#branda-cookie-notice .button,
+#branda-cookie-notice .button:link {
+	color: #ffffff;
+	border-color: #006799;
+	background-color: #0085ba;
+	border-style: solid;
+	border-width: 1px;
+	-webkit-border-radius: 5px;
+	-moz-border-radius: 5px;
+	border-radius: 5px;
+}
+#branda-cookie-notice .button:visited {
+}
+#branda-cookie-notice .button:hover {
+	color: #ffffff;
+	border-color: #006799;
+	background-color: #008ec2;
+}
+#branda-cookie-notice .button:active {
+	color: #ffffff;
+	border-color: #006799;
+	background-color: #0073aa;
+}
+#branda-cookie-notice .button:focus {
+	color: #ffffff;
+	border-color: #5b9dd9;
+	background-color: #008ec2;
+}
