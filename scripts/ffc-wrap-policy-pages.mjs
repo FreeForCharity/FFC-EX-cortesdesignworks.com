@@ -214,12 +214,18 @@ export function wrapPolicyPage(shellHtml, policyHtml, route, depthOverride) {
     out,
     /<script\b[^>]*type=["']application\/ld\+json["'][^>]*>[\s\S]*?<\/script\b[^>]*>/gi,
   );
-  if (route) {
-    out = out.replace(
-      /<\/title>/i,
-      () => `</title><link rel="canonical" href="/${route}${depthOverride === 0 ? '' : '/'}">`,
-    );
-  }
+  // Carry the policy page's own canonical and description (Next builds the
+  // canonical with siteUrl(), which is right for both the github.io preview
+  // and the custom domain). Fall back to a root-relative canonical.
+  const ownCanon = /<link\b[^>]*rel=["']canonical["'][^>]*>/i.exec(String(policyHtml));
+  const ownDesc = /<meta\b[^>]*name=["']description["'][^>]*>/i.exec(String(policyHtml));
+  const headExtra =
+    (ownCanon
+      ? ownCanon[0]
+      : route
+        ? `<link rel="canonical" href="/${route}${depthOverride === 0 ? '' : '/'}">`
+        : '') + (ownDesc ? ownDesc[0] : '');
+  if (headExtra) out = out.replace(/<\/title>/i, () => `</title>${headExtra}`);
   return out;
 }
 
