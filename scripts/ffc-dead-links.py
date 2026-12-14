@@ -77,6 +77,14 @@ def fix(html: str, up: str) -> str:
     html = re.sub(r'<a href="mailto:hello@divi\.com">(.*?)</a>', r"<span>\1</span>", html)
     if "/*ffc-social*/" not in html and '<style id="ffc-static-site">' in html:
         html = html.replace('<style id="ffc-static-site">', '<style id="ffc-static-site">' + HIDE_CSS, 1)
+    # The live site's own Branda cookie bar is unhidden by its script on
+    # phones, which put a second cookie banner under the FFC one.
+    if "/*ffc-branda*/" not in html and '<style id="ffc-static-site">' in html:
+        html = html.replace(
+            '<style id="ffc-static-site">',
+            '<style id="ffc-static-site">/*ffc-branda*/#branda-cookie-notice-wrap,#branda-cookie-notice{display:none!important}',
+            1,
+        )
     return html
 
 
