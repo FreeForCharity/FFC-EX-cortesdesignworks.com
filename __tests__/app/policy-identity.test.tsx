@@ -200,12 +200,14 @@ describe('the supporting-organization disclosure', () => {
     const text = container.textContent ?? ''
 
     if (isSupporterSite) {
-      expect(text).not.toContain('participates in the free website program run by')
+      expect(text).not.toContain('This website is hosted by')
       return
     }
 
     expect(text).toContain(siteConfig.supportedBy.name)
-    expect(text).toContain('participates in the free website program run by')
+    // Site-specific wording: Cortes Design Works is a business client of the
+    // supporter, not a charity in its free website program.
+    expect(text).toContain('This website is hosted by')
     // The three things the disclosure has to answer.
     expect(text).toMatch(/responsible for/i)
     expect(text).toMatch(/cannot delete an individual entry/i)

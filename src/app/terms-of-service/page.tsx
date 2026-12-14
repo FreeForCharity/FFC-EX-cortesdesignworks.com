@@ -14,6 +14,8 @@ export default function TermsOfService() {
     <main id="main-content" className="pt-[130px] pb-[54px]">
       <div className="py-[27px] w-[90%] md:w-[80%] mx-auto">
         <div className="aria-font">
+          {/* Site-specific: Cortes Design Works is a business; the template's
+              donation, payment-refund and account sections are removed. */}
           {/* Effective Date */}
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
             <em>Effective Date: 11-20-2024</em>
@@ -40,7 +42,7 @@ export default function TermsOfService() {
             please do not use our Services.
           </p>
           <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            This website is provided through the free website program run by{' '}
+            This website is hosted by{' '}
             <a
               href={siteConfig.supportedBy.url}
               className="text-[#0062cc] underline"
@@ -49,11 +51,11 @@ export default function TermsOfService() {
             >
               {siteConfig.supportedBy.name}
             </a>
-            . {siteConfig.supportedBy.name} supplies the hosting and infrastructure;{' '}
-            {siteConfig.name} remains responsible for this site&apos;s content and for these Terms.{' '}
-            {siteConfig.supportedBy.name}&apos;s own terms govern its separate services and are not
-            incorporated into these Terms. How this arrangement affects your personal data is set
-            out in our Privacy Policy.
+            . {siteConfig.supportedBy.name} supplies the hosting and infrastructure as a service to{' '}
+            {siteConfig.name}; {siteConfig.name} remains responsible for this site&apos;s content
+            and for these Terms. {siteConfig.supportedBy.name}&apos;s own terms govern its separate
+            services and are not incorporated into these Terms. How this arrangement affects your
+            personal data is set out in our Privacy Policy.
           </p>
 
           {/* Eligibility */}
@@ -69,17 +71,6 @@ export default function TermsOfService() {
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
             Use of Services
           </h1>
-
-          <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
-            Account Registration
-          </h2>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            To access certain features of our Services, you may be required to register for an
-            account. You agree to provide accurate, current, and complete information during the
-            registration process and to update such information to keep it accurate, current, and
-            complete. You are responsible for safeguarding your password and for any activities or
-            actions under your account.
-          </p>
 
           <h2 className="text-[26px] text-[#333] pb-[10px] leading-[26px] font-[500]">
             Prohibited Activities
@@ -102,25 +93,7 @@ export default function TermsOfService() {
             <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
               Collecting or storing personal data about other users without their consent.
             </li>
-            <li className="text-[14px] text-[#666] leading-[24px] font-[500]">
-              Using the Services to solicit funds outside the scope of {siteConfig.name}’s mission.
-            </li>
           </ul>
-
-          {/* Donations */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">Donations</h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All donations made to {siteConfig.name} are voluntary and non-refundable. By making a
-            donation, you agree to our Donation Policy, which is incorporated by reference into
-            these Terms.
-          </p>
-
-          {/* Payments */}
-          <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">Payments</h1>
-          <p className="text-[14px] text-[#666] pb-[10px] leading-[24px] font-[500]">
-            All payments made to {siteConfig.name} are voluntary and non-refundable. No refunds will
-            be given due to the nonprofit nature of {siteConfig.name}.
-          </p>
 
           {/* Intellectual Property */}
           <h1 className="text-[30px] text-[#333] pb-[10px] leading-[1em] font-[500]">
