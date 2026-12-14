@@ -1,0 +1,54 @@
+FFC-0001 repository checks
+Node 26.13.1, macOS, local workspace. Install hooks disabled.
+
+pnpm run build: template static export passed (12/12 static pages generated).
+pnpm exec tsc --noEmit: exit 0.
+pnpm run check:drift: exit 0, no drift detected.
+
+pnpm test:
+Test Suites: 4 failed, 40 passed, 44 total
+Tests:       6 failed, 555 passed, 561 total
+
+pnpm test --runInBand: 43/44 suites, 559/561 tests passed.
+Remaining suite: __tests__/scripts/smoke-check-exit.test.ts.
+Passing-run process exit: expected <3000 ms, observed 5709 ms.
+Retry-delay process exit: expected <8000 ms, observed 9214 ms.
+
+pnpm run test:e2e: initial webServer failed to start when nested pnpm attempted to install outside the workspace.
+pnpm@10.34.5 was then installed in scratch with lifecycle hooks disabled.
+pnpm run test:e2e --workers=1 --reporter=line: 24 passed, 28 failed.
+Chromium 153 ran through a scratch executable named chromium that passes --single-process --in-process-gpu.
+This run targeted the existing template export on port 3000.
+Failure headings from the runner:
+1) [chromium] › tests/cookie-consent.spec.ts:55:7 › Cookie Consent Banner › should hide banner after clicking Accept All
+2) [chromium] › tests/cookie-consent.spec.ts:77:7 › Cookie Consent Banner › should persist Accept All choice and not show banner on subsequent visits
+3) [chromium] › tests/cookie-consent.spec.ts:137:7 › Cookie Preferences Modal › should open preferences modal when clicking Customize
+4) [chromium] › tests/cookie-consent.spec.ts:164:7 › Cookie Preferences Modal › should close modal when clicking Cancel
+5) [chromium] › tests/cookie-consent.spec.ts:196:7 › Cookie Preferences Modal › should close modal when clicking outside (overlay)
+6) [chromium] › tests/cookie-consent.spec.ts:244:7 › Cookie Preferences Modal › should allow toggling analytics and marketing cookies
+7) [chromium] › tests/cookie-consent.spec.ts:317:7 › Cookie Consent Accessibility › modal should have proper ARIA attributes
+8) [chromium] › tests/cookie-consent.spec.ts:332:5 › an advertising opt-out reaches another open tab without navigation
+9) [chromium] › tests/copyright.spec.ts:36:7 › Footer Copyright Notice › should display link to organization website in copyright notice
+10) [chromium] › tests/footer-only.spec.ts:42:7 › Footer-only template › should render the Footer
+11) [chromium] › tests/google-tag-manager.spec.ts:46:7 › Google Tag Manager Integration › should initialize dataLayer on page load
+12) [chromium] › tests/google-tag-manager.spec.ts:70:7 › Google Tag Manager Integration › must NOT ship a GTM noscript fallback
+13) [chromium] › tests/google-tag-manager.spec.ts:110:7 › Google Tag Manager Integration › should load GTM script after page interaction
+14) [chromium] › tests/google-tag-manager.spec.ts:199:7 › Google Tag Manager Integration › should work with cookie consent system
+15) [chromium] › tests/policy-pages.spec.ts:40:9 › Policy pages › Privacy Policy page loads and renders heading
+16) [chromium] › tests/policy-pages.spec.ts:40:9 › Policy pages › Terms of Service page loads and renders heading
+17) [chromium] › tests/policy-pages.spec.ts:40:9 › Policy pages › Security Acknowledgements page loads and renders heading
+18) [chromium] › tests/policy-pages.spec.ts:49:7 › Policy pages › footer contains policy links with correct hrefs
+19) [chromium] › tests/social-links.spec.ts:18:7 › Footer Social Links › should not contain Google+ social link
+20) [chromium] › tests/social-links.spec.ts:49:7 › Footer Social Links › should render exactly the configured social icons
+21) [mobile-chrome] › tests/copyright.spec.ts:36:7 › Footer Copyright Notice › should display link to organization website in copyright notice
+22) [mobile-chrome] › tests/footer-only.spec.ts:17:7 › Footer-only template › should render the Team section when the home page includes it
+23) [mobile-chrome] › tests/footer-only.spec.ts:42:7 › Footer-only template › should render the Footer
+24) [mobile-chrome] › tests/policy-pages.spec.ts:40:9 › Policy pages › Privacy Policy page loads and renders heading
+25) [mobile-chrome] › tests/policy-pages.spec.ts:40:9 › Policy pages › Terms of Service page loads and renders heading
+26) [mobile-chrome] › tests/policy-pages.spec.ts:40:9 › Policy pages › Security Acknowledgements page loads and renders heading
+27) [mobile-chrome] › tests/policy-pages.spec.ts:40:9 › Policy pages › Vulnerability Disclosure Policy page loads and renders heading
+28) [mobile-chrome] › tests/policy-pages.spec.ts:49:7 › Policy pages › footer contains policy links with correct hrefs
+
+pnpm run format and pnpm run format:check: passed.
+pnpm run lint: 0 errors, 2 existing img warnings.
+pnpm test --runInBand --runTestsByPath __tests__/scripts/smoke-check-exit.test.ts: 2 passed, 2 failed. The two timing assertions observed 31938 ms and 28432 ms on that run.

@@ -1,0 +1,184 @@
+[
+  {
+    "path": "/",
+    "resolved": "/",
+    "status": 200,
+    "title": "Home | Cortes Design Works",
+    "sha256": "2919f34b02d5e468c0375b91b73b68990e503cec65cab9de3509d6451069f7ce"
+  },
+  {
+    "path": "/services/",
+    "resolved": "/services/",
+    "status": 200,
+    "title": "Services | Cortes Design Works",
+    "sha256": "c4c7976938a63bcedd7e15fcb0f4cc912bf982d998feef7b1c92b7f13967985c"
+  },
+  {
+    "path": "/portfolio/",
+    "resolved": "/portfolio/",
+    "status": 200,
+    "title": "Portfolio | Cortes Design Works",
+    "sha256": "545e3f2f232f2b4e33d6dc005f5a0179e7b90b86f8a061021cc099eec64c1956"
+  },
+  {
+    "path": "/testimonials/",
+    "resolved": "/testimonials/",
+    "status": 200,
+    "title": "Testimonials | Cortes Design Works",
+    "sha256": "636d67397f4ff6f7e9ac876848132cd3b08e8c9bc9295937189e2f22247fe7cb"
+  },
+  {
+    "path": "/contact/",
+    "resolved": "/contact/",
+    "status": 200,
+    "title": "Contact | Cortes Design Works",
+    "sha256": "d258a53d5a2cd4a074a62993dd67ea67b085d27174b24f1e881a8ef37f085071"
+  },
+  {
+    "path": "/hub/",
+    "resolved": "/hub/",
+    "status": 200,
+    "title": "Free For Charity",
+    "sha256": "1ab43197b6e2abba394c7d5d47796972a4205c3373e0de19aa38f283c3dc4a73"
+  },
+  {
+    "path": "/sample-page/",
+    "resolved": "/sample-page/",
+    "status": 200,
+    "title": "Sample Page | Cortes Design Works",
+    "sha256": "d3013af1b7cb6ce4e8d425d704c8acb0570bd00a622b1852642993f50efc5e95"
+  },
+  {
+    "path": "/2025/03/13/hello-world/",
+    "resolved": "/2025/03/13/hello-world/",
+    "status": 200,
+    "title": "Hello world! | Cortes Design Works",
+    "sha256": "844a992f8fbc1e0498cc1c6897678a387d9872b8d76e75bbac9e505a18df9f71"
+  },
+  {
+    "path": "/category/uncategorized/",
+    "resolved": "/category/uncategorized/",
+    "status": 200,
+    "title": "Uncategorized | Cortes Design Works",
+    "sha256": "c1fa6d676b15313c0e5bb382b969cb02fdb9d50915ffb60f81dc48092c1b91a0"
+  },
+  {
+    "path": "/?page_id=64",
+    "resolved": "/",
+    "status": 200,
+    "title": "Home | Cortes Design Works",
+    "sha256": "2919f34b02d5e468c0375b91b73b68990e503cec65cab9de3509d6451069f7ce"
+  },
+  {
+    "path": "/?page_id=66",
+    "resolved": "/services/",
+    "status": 200,
+    "title": "Services | Cortes Design Works",
+    "sha256": "c4c7976938a63bcedd7e15fcb0f4cc912bf982d998feef7b1c92b7f13967985c"
+  },
+  {
+    "path": "/?page_id=68",
+    "resolved": "/portfolio/",
+    "status": 200,
+    "title": "Portfolio | Cortes Design Works",
+    "sha256": "545e3f2f232f2b4e33d6dc005f5a0179e7b90b86f8a061021cc099eec64c1956"
+  },
+  {
+    "path": "/?page_id=70",
+    "resolved": "/testimonials/",
+    "status": 200,
+    "title": "Testimonials | Cortes Design Works",
+    "sha256": "636d67397f4ff6f7e9ac876848132cd3b08e8c9bc9295937189e2f22247fe7cb"
+  },
+  {
+    "path": "/?page_id=72",
+    "resolved": "/contact/",
+    "status": 200,
+    "title": "Contact | Cortes Design Works",
+    "sha256": "a992210f7ca9ed394565612f327aab3dcaa87275448f0fc8c803b446878ce257"
+  },
+  {
+    "path": "/?page_id=61",
+    "resolved": "/hub/",
+    "status": 200,
+    "title": "Free For Charity",
+    "sha256": "1ab43197b6e2abba394c7d5d47796972a4205c3373e0de19aa38f283c3dc4a73"
+  },
+  {
+    "path": "/?page_id=2",
+    "resolved": "/sample-page/",
+    "status": 200,
+    "title": "Sample Page | Cortes Design Works",
+    "sha256": "d3013af1b7cb6ce4e8d425d704c8acb0570bd00a622b1852642993f50efc5e95"
+  },
+  {
+    "path": "/?p=64",
+    "resolved": "/",
+    "status": 200,
+    "title": "Home | Cortes Design Works",
+    "sha256": "2919f34b02d5e468c0375b91b73b68990e503cec65cab9de3509d6451069f7ce"
+  },
+  {
+    "path": "/?p=66",
+    "resolved": "/services/",
+    "status": 200,
+    "title": "Services | Cortes Design Works",
+    "sha256": "c4c7976938a63bcedd7e15fcb0f4cc912bf982d998feef7b1c92b7f13967985c"
+  },
+  {
+    "path": "/?p=68",
+    "resolved": "/portfolio/",
+    "status": 200,
+    "title": "Portfolio | Cortes Design Works",
+    "sha256": "545e3f2f232f2b4e33d6dc005f5a0179e7b90b86f8a061021cc099eec64c1956"
+  },
+  {
+    "path": "/?p=70",
+    "resolved": "/testimonials/",
+    "status": 200,
+    "title": "Testimonials | Cortes Design Works",
+    "sha256": "636d67397f4ff6f7e9ac876848132cd3b08e8c9bc9295937189e2f22247fe7cb"
+  },
+  {
+    "path": "/?p=72",
+    "resolved": "/contact/",
+    "status": 200,
+    "title": "Contact | Cortes Design Works",
+    "sha256": "d053ee2bf5258383c40df265845ae3a5afb1be0636b4a85b0a2a40222b5b130d"
+  },
+  {
+    "path": "/?p=61",
+    "resolved": "/hub/",
+    "status": 200,
+    "title": "Free For Charity",
+    "sha256": "1ab43197b6e2abba394c7d5d47796972a4205c3373e0de19aa38f283c3dc4a73"
+  },
+  {
+    "path": "/?p=2",
+    "resolved": "/sample-page/",
+    "status": 200,
+    "title": "Sample Page | Cortes Design Works",
+    "sha256": "d3013af1b7cb6ce4e8d425d704c8acb0570bd00a622b1852642993f50efc5e95"
+  },
+  {
+    "path": "/?p=1",
+    "resolved": "/2025/03/13/hello-world/",
+    "status": 200,
+    "title": "Hello world! | Cortes Design Works",
+    "sha256": "844a992f8fbc1e0498cc1c6897678a387d9872b8d76e75bbac9e505a18df9f71"
+  },
+  {
+    "path": "/author/admin/",
+    "resolved": "/author/admin/",
+    "status": 200,
+    "title": "admin | Cortes Design Works",
+    "sha256": "7fecf25b91ac82632babb28b084b676de2157d031bbfe7aef5a14cdff8b268f3"
+  },
+  {
+    "path": "/cdn-cgi/l/email-protection",
+    "resolved": "/cdn-cgi/l/email-protection",
+    "status": 404,
+    "title": "Email Protection | Cloudflare",
+    "sha256": "c4b17dd00e0422b3b945c4bd4d0415e82b7171c57e7b78341e44c95d55658a8b"
+  }
+]

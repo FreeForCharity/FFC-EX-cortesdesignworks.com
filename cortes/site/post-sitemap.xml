@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- SMARTCRAWL SITEMAP -->
+<urlset
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 https://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd"
+	xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+	>
+			<url>
+<loc>https://cortesdesignworks.com/</loc>
+<lastmod>2026-11-17T22:31:33+00:00</lastmod>
+</url>			<url>
+<loc>https://cortesdesignworks.com/2025/03/13/hello-world/</loc>
+<lastmod>2025-03-13T22:13:35+00:00</lastmod>
+</url>	</urlset>

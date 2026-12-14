@@ -1,0 +1,65 @@
+[
+  {
+    "viewport": "desktop",
+    "path": "/2025/03/13/hello-world/",
+    "baseline": "4765ccfc7031cdea1ddf7b0b0a80b1c283ea3340d2c5cefaad6c1ad187ebd2f2",
+    "preview": "4765ccfc7031cdea1ddf7b0b0a80b1c283ea3340d2c5cefaad6c1ad187ebd2f2",
+    "equalWithNoticeTextExcluded": true
+  },
+  {
+    "viewport": "desktop",
+    "path": "/category/uncategorized/",
+    "baseline": "e0e050cbbe82bc897a7b5b900f592dc32156446cb7d9aa0fc568d1cc06b1dcaf",
+    "preview": "e0e050cbbe82bc897a7b5b900f592dc32156446cb7d9aa0fc568d1cc06b1dcaf",
+    "equalWithNoticeTextExcluded": true
+  },
+  {
+    "viewport": "desktop",
+    "path": "/author/admin/",
+    "baseline": "2737aec913a12e86b1416ed7fe52a365075a2ae0329d1bf8ee774dd7736350cc",
+    "preview": "70d1a46e4d34aa53d09e39791cab22472f21cb39e40ae6f30dd14a9218d6ee14",
+    "equalWithNoticeTextExcluded": true
+  },
+  {
+    "viewport": "tablet",
+    "path": "/2025/03/13/hello-world/",
+    "baseline": "e8fa4832c399cbe1899e39c115557bb16097a4e92cbd222bed9f34af37b482e4",
+    "preview": "adc6f10b97a9723226c9c93892b39cf062833dbeb19b1287223ae1b86fdcaf69",
+    "equalWithNoticeTextExcluded": true
+  },
+  {
+    "viewport": "tablet",
+    "path": "/author/admin/",
+    "baseline": "1085055a1e03fa1c589adf557d706f34631fa843232f0d35e144531262e3d793",
+    "preview": "166b874941127c2b805d1433ce2d69225e2f6de5f6b8774dee73c163d003a27a",
+    "equalWithNoticeTextExcluded": true
+  },
+  {
+    "viewport": "mobile",
+    "path": "/portfolio/",
+    "baseline": "243466347e4d60b4c2ee87a3b335f8a6f00678af991b26e9421e36d47215b88b",
+    "preview": "c498586d92bbdc715357723b0febdddca77a738703cd9115368d3bceba1183d7",
+    "equalWithNoticeTextExcluded": true
+  },
+  {
+    "viewport": "mobile",
+    "path": "/2025/03/13/hello-world/",
+    "baseline": "e8fa4832c399cbe1899e39c115557bb16097a4e92cbd222bed9f34af37b482e4",
+    "preview": "adc6f10b97a9723226c9c93892b39cf062833dbeb19b1287223ae1b86fdcaf69",
+    "equalWithNoticeTextExcluded": true
+  },
+  {
+    "viewport": "mobile",
+    "path": "/category/uncategorized/",
+    "baseline": "0456d1f3fb0ad1374be0aa0468d57c0da3c4165e1b9824575bdf16eb9178b701",
+    "preview": "0456d1f3fb0ad1374be0aa0468d57c0da3c4165e1b9824575bdf16eb9178b701",
+    "equalWithNoticeTextExcluded": true
+  },
+  {
+    "viewport": "mobile",
+    "path": "/author/admin/",
+    "baseline": "1085055a1e03fa1c589adf557d706f34631fa843232f0d35e144531262e3d793",
+    "preview": "166b874941127c2b805d1433ce2d69225e2f6de5f6b8774dee73c163d003a27a",
+    "equalWithNoticeTextExcluded": true
+  }
+]

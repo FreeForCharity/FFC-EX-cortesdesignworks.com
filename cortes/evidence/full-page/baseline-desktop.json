@@ -1,0 +1,444 @@
+[
+  {
+    "path": "/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com"
+    ],
+    "status": 200,
+    "title": "Home | Cortes Design Works",
+    "visibleText": "5a6dd9523f706708562a401534039945ec5ed190096003bdd1efafcdefa901b7",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/"
+    ],
+    "servicesClick": "/services/"
+  },
+  {
+    "path": "/services/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com"
+    ],
+    "status": 200,
+    "title": "Services | Cortes Design Works",
+    "visibleText": "7636ec76a74a85ff4044030b3bd2f7d8919366e494322b4e855e69df694e8b41",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/services/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/"
+    ]
+  },
+  {
+    "path": "/portfolio/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com"
+    ],
+    "status": 200,
+    "title": "Portfolio | Cortes Design Works",
+    "visibleText": "cd9bc30f4e958e901246d152fc9f942efa4b3eb8614718455c89648c81facf6c",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/portfolio/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/"
+    ]
+  },
+  {
+    "path": "/testimonials/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com"
+    ],
+    "status": 200,
+    "title": "Testimonials | Cortes Design Works",
+    "visibleText": "4d371863cbc3689554b1e08ed784718d2af66978a16b88feb5017d1b95df384f",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/testimonials/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/"
+    ]
+  },
+  {
+    "path": "/contact/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com"
+    ],
+    "status": 200,
+    "title": "Contact | Cortes Design Works",
+    "visibleText": "348cc8301f6bb1574b562f2f9b7f6f44614da817ba54f614cad1278619e17e8b",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/contact/"
+      ],
+      [
+        "post",
+        "/contact/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/",
+      "mailto:hello@divi.com"
+    ]
+  },
+  {
+    "path": "/hub/",
+    "blocked": [],
+    "failures": [],
+    "errors": [],
+    "hosts": [
+      "cortesdesignworks.com",
+      "fonts.bunny.net",
+      "wpmudev.com"
+    ],
+    "status": 200,
+    "title": "Free For Charity",
+    "visibleText": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "forms": [],
+    "links": []
+  },
+  {
+    "path": "/sample-page/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com"
+    ],
+    "status": 200,
+    "title": "Sample Page | Cortes Design Works",
+    "visibleText": "8ca6c694572fe2208724c561eb058a2d094315b37261872e730c894a2e5adea4",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/sample-page/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/",
+      "https://cortesdesignworks.com/wp-admin/"
+    ]
+  },
+  {
+    "path": "/2025/03/13/hello-world/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com",
+      "secure.gravatar.com"
+    ],
+    "status": 200,
+    "title": "Hello world! | Cortes Design Works",
+    "visibleText": "4765ccfc7031cdea1ddf7b0b0a80b1c283ea3340d2c5cefaad6c1ad187ebd2f2",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/wp-comments-post.php"
+      ],
+      [
+        "post",
+        "/2025/03/13/hello-world/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/",
+      "https://cortesdesignworks.com/category/uncategorized/",
+      "https://cortesdesignworks.com/2025/03/13/hello-world/#respond",
+      "https://cortesdesignworks.com/author/admin/",
+      "https://wordpress.org/",
+      "https://gravatar.com/",
+      "https://cortesdesignworks.com/2025/03/13/hello-world/?replytocom=1#respond",
+      "/2025/03/13/hello-world/#respond"
+    ]
+  },
+  {
+    "path": "/category/uncategorized/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "salvattore is not defined",
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com"
+    ],
+    "status": 200,
+    "title": "Uncategorized | Cortes Design Works",
+    "visibleText": "e0e050cbbe82bc897a7b5b900f592dc32156446cb7d9aa0fc568d1cc06b1dcaf",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/category/uncategorized/"
+      ],
+      [
+        "post",
+        "/category/uncategorized/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/",
+      "https://cortesdesignworks.com/2025/03/13/hello-world/",
+      "https://cortesdesignworks.com/category/uncategorized/"
+    ]
+  },
+  {
+    "path": "/author/admin/",
+    "blocked": [
+      "POST https://analytics2.wpmudev.com/track/"
+    ],
+    "failures": [
+      [
+        "net::ERR_FAILED",
+        "/track/"
+      ]
+    ],
+    "errors": [
+      "salvattore is not defined",
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "hosts": [
+      "analytics.wpmucdn.com",
+      "analytics2.wpmudev.com",
+      "b3959862.assetcdn.net",
+      "cortesdesignworks.com",
+      "fonts.gstatic.com",
+      "secure.gravatar.com"
+    ],
+    "status": 200,
+    "title": "admin | Cortes Design Works",
+    "visibleText": "2737aec913a12e86b1416ed7fe52a365075a2ae0329d1bf8ee774dd7736350cc",
+    "forms": [
+      [
+        "get",
+        "/"
+      ],
+      [
+        "post",
+        "/author/admin/"
+      ]
+    ],
+    "links": [
+      "",
+      "#",
+      "https://cortesdesignworks.com/",
+      "https://cortesdesignworks.com/services/",
+      "https://cortesdesignworks.com/portfolio/",
+      "https://cortesdesignworks.com/testimonials/",
+      "https://cortesdesignworks.com/contact/",
+      "https://cortesdesignworks.com/2025/03/13/hello-world/",
+      "https://cortesdesignworks.com/category/uncategorized/"
+    ]
+  }
+]

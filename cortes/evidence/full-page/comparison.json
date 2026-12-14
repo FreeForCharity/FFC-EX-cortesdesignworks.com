@@ -1,0 +1,517 @@
+[
+  {
+    "path": "/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        3864
+      ],
+      [
+        1440,
+        3864
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/services/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        5577
+      ],
+      [
+        1440,
+        5577
+      ]
+    ],
+    "exactJpegMatch": false,
+    "differenceBounds": [
+      303,
+      2479,
+      1025,
+      2504
+    ]
+  },
+  {
+    "path": "/portfolio/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        4706
+      ],
+      [
+        1440,
+        4706
+      ]
+    ],
+    "exactJpegMatch": false,
+    "differenceBounds": [
+      239,
+      3807,
+      449,
+      4033
+    ]
+  },
+  {
+    "path": "/testimonials/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        3644
+      ],
+      [
+        1440,
+        3644
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/contact/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        3063
+      ],
+      [
+        1440,
+        3063
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/hub/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        900
+      ],
+      [
+        1440,
+        900
+      ]
+    ],
+    "exactJpegMatch": false,
+    "differenceBounds": [
+      0,
+      0,
+      1440,
+      900
+    ]
+  },
+  {
+    "path": "/sample-page/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        944
+      ],
+      [
+        1440,
+        944
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/2025/03/13/hello-world/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        3094
+      ],
+      [
+        1440,
+        3094
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/category/uncategorized/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        1438
+      ],
+      [
+        1440,
+        1438
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/author/admin/",
+    "device": "desktop",
+    "dimensions": [
+      [
+        1440,
+        1323
+      ],
+      [
+        1440,
+        1323
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        5796
+      ],
+      [
+        768,
+        5796
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/services/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        8103
+      ],
+      [
+        768,
+        8103
+      ]
+    ],
+    "exactJpegMatch": false,
+    "differenceBounds": [
+      152,
+      3008,
+      481,
+      3720
+    ]
+  },
+  {
+    "path": "/portfolio/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        6623
+      ],
+      [
+        768,
+        6623
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/testimonials/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        4474
+      ],
+      [
+        768,
+        4474
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/contact/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        3695
+      ],
+      [
+        768,
+        3695
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/hub/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        1024
+      ],
+      [
+        768,
+        1024
+      ]
+    ],
+    "exactJpegMatch": false,
+    "differenceBounds": [
+      0,
+      0,
+      768,
+      1024
+    ]
+  },
+  {
+    "path": "/sample-page/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        1553
+      ],
+      [
+        768,
+        1553
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/2025/03/13/hello-world/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        3522
+      ],
+      [
+        768,
+        3522
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/category/uncategorized/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        1917
+      ],
+      [
+        768,
+        1917
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/author/admin/",
+    "device": "tablet",
+    "dimensions": [
+      [
+        768,
+        1934
+      ],
+      [
+        768,
+        1934
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        5093
+      ],
+      [
+        390,
+        5093
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/services/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        7978
+      ],
+      [
+        390,
+        7978
+      ]
+    ],
+    "exactJpegMatch": false,
+    "differenceBounds": [
+      118,
+      2520,
+      161,
+      3761
+    ]
+  },
+  {
+    "path": "/portfolio/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        5630
+      ],
+      [
+        390,
+        5630
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/testimonials/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        4163
+      ],
+      [
+        390,
+        4163
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/contact/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        3767
+      ],
+      [
+        390,
+        3767
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/hub/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        844
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "exactJpegMatch": false,
+    "differenceBounds": [
+      0,
+      0,
+      390,
+      844
+    ]
+  },
+  {
+    "path": "/sample-page/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        1737
+      ],
+      [
+        390,
+        1737
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/2025/03/13/hello-world/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        3580
+      ],
+      [
+        390,
+        3580
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/category/uncategorized/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        1793
+      ],
+      [
+        390,
+        1793
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  },
+  {
+    "path": "/author/admin/",
+    "device": "mobile",
+    "dimensions": [
+      [
+        390,
+        1967
+      ],
+      [
+        390,
+        1967
+      ]
+    ],
+    "exactJpegMatch": true,
+    "differenceBounds": null
+  }
+]

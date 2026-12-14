@@ -1,0 +1,30 @@
+FFC-0001 · December 8, 2026 · local working tree on cdc177e9ed4af3fb084ad4fa21348b4a1bc9d3e2
+Runtime: Node v26.13.1, pnpm 10.34.5, Playwright 1.63.0 Chromium headless shell build 1243 (macOS arm64).
+Dependencies: pnpm install --frozen-lockfile --ignore-scripts
+
+pnpm run format / pnpm run format:check — exit 0. All matched files use Prettier code style.
+pnpm run lint — final exit 0. Two existing Next.js img warnings (template header and footer).
+pnpm exec tsc --noEmit — exit 0.
+pnpm run build — exit 0. Verified 375 source asset records and exported Cortes to out/.
+pnpm run check:drift — exit 0. No drift detected.
+
+pnpm test --runInBand (before timing correction) — 43/44 suites and 559/561 tests passed.
+__tests__/scripts/smoke-check-exit.test.ts measured 13,359 ms startup-through-exit vs 3,000 ms and
+14,077 ms startup-through-retry/exit vs 8,000 ms. Both tests also passed unchanged in isolation.
+After correction, injecting a 4 s exit delay into the smoke child in scratch failed its 3,000 ms
+post-summary assertion with an observed 4,141 ms. The 60 s whole-process watchdog remains active.
+
+pnpm run test:e2e --workers=1 --reporter=line — exit 1. The Cortes journey reached all ten pages.
+Its soft assertions found /hub/ returned HTTP 404 with an empty title instead of 200 / Free For
+Charity, and /sample-page/'s link to /wp-admin/ returned 404. No other assertions failed.
+
+node scripts/check-cortes.mjs http://127.0.0.1:8789/ — exit 1. Nine of ten canonical routes matched.
+One broken dashboard link, 19 of 19 attachment slug matches, 375 of 375 served SHA-256 matches.
+The same command at http://127.0.0.1:8790/cortes/ returned the same counts.
+node scripts/review-cortes.mjs — Hub returned 404 in the three preview contexts. The other 27
+preview visits had no failed requests or page errors. No preview legacy-host requests were attempted.
+node scripts/cortes-interactions.mjs — four search cases and 19 image permalinks matched. Both Hub
+ID aliases reached its 404. The subpath run returned exit 1 on those title mismatches.
+
+pnpm test --runInBand (final working tree) — exit 0. 44/44 suites, 561/561 tests passed in 339.874 s.
+git diff --check — exit 0. All 92 relative Markdown evidence links in the handoff resolved locally.

@@ -1,0 +1,2252 @@
+[
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/123/et-core-unified-cpt-123.min.css?digest=9d04ecec05b9d10dee03f732ddd93907",
+    "file": "assets/787d052fa30b4b8cf6076cdc905f82b278ee056dc64e05381670c4ccfbde0487.css",
+    "bytes": 5073,
+    "sha256": "787d052fa30b4b8cf6076cdc905f82b278ee056dc64e05381670c4ccfbde0487"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/123/et-core-unified-cpt-deferred-123.min.css?digest=c09c142de87f0e0576325e18de42f883",
+    "file": "assets/f8d3f01dc463d4a0504ae5e2029f94865a5c78f8f460c82ff4a33b2bacf2f38b.css",
+    "bytes": 6214,
+    "sha256": "f8d3f01dc463d4a0504ae5e2029f94865a5c78f8f460c82ff4a33b2bacf2f38b"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/124/et-core-unified-cpt-deferred-124.min.css?digest=c09c142de87f0e0576325e18de42f883",
+    "file": "assets/d1c90745e124fde854f6669da4d5d959e7d07b5d31314d0d9a1a40ee8b6e04f2.css",
+    "bytes": 31998,
+    "sha256": "d1c90745e124fde854f6669da4d5d959e7d07b5d31314d0d9a1a40ee8b6e04f2"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/125/et-core-unified-cpt-deferred-125.min.css?digest=9d04ecec05b9d10dee03f732ddd93907",
+    "file": "assets/b6acded6d3e2cb61c9bc6077295ad30c6c4a6c2a9cb4d658a1144d5b4ee13ef5.css",
+    "bytes": 12878,
+    "sha256": "b6acded6d3e2cb61c9bc6077295ad30c6c4a6c2a9cb4d658a1144d5b4ee13ef5"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/127/et-core-unified-cpt-127.min.css?digest=b6af1701ead41614a01b265eaa2b09a1",
+    "file": "assets/47346c48cea36bf372ed95fb0feff9157eaa2ea9e2b926e2f2d4defd85dbc491.css",
+    "bytes": 7478,
+    "sha256": "47346c48cea36bf372ed95fb0feff9157eaa2ea9e2b926e2f2d4defd85dbc491"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/127/et-core-unified-cpt-deferred-127.min.css?digest=e0254b2ef1bec2e22537f8d648280fd1",
+    "file": "assets/47346c48cea36bf372ed95fb0feff9157eaa2ea9e2b926e2f2d4defd85dbc491.css",
+    "bytes": 7478,
+    "sha256": "47346c48cea36bf372ed95fb0feff9157eaa2ea9e2b926e2f2d4defd85dbc491"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/64/et-core-unified-tb-123-tb-124-deferred-64.min.css?digest=8162b391894776ee375078d3152bfb95",
+    "file": "assets/c6648ca0f491d2097990962d06c2897a4bab83acbe8d873293a78697f0992f24.css",
+    "bytes": 45138,
+    "sha256": "c6648ca0f491d2097990962d06c2897a4bab83acbe8d873293a78697f0992f24"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/66/et-core-unified-tb-123-tb-124-deferred-66.min.css?digest=17530746c402308fae1f09dd24cdbae8",
+    "file": "assets/f3cf0e83805667978f6645defac3e41269e07c7bb9c38c53dcc275993af5b70f.css",
+    "bytes": 49813,
+    "sha256": "f3cf0e83805667978f6645defac3e41269e07c7bb9c38c53dcc275993af5b70f"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/68/et-core-unified-tb-123-tb-124-deferred-68.min.css?digest=4ab4fd11553e52db1c485a0367b3fa6c",
+    "file": "assets/0d03d95a2955d84b3009f17c743ddfb69fa0fcd04f64726d6a8910fb1f2df0a9.css",
+    "bytes": 41198,
+    "sha256": "0d03d95a2955d84b3009f17c743ddfb69fa0fcd04f64726d6a8910fb1f2df0a9"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/70/et-core-unified-tb-123-tb-124-deferred-70.min.css?digest=f48941cf6b162ef386d7252034af1233",
+    "file": "assets/9dce028eda4a61f7c938cfd694c13d7668a0d8f6225cfeb0f571ec2758b6a929.css",
+    "bytes": 30052,
+    "sha256": "9dce028eda4a61f7c938cfd694c13d7668a0d8f6225cfeb0f571ec2758b6a929"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/72/et-core-unified-tb-123-tb-124-deferred-72.min.css?digest=03f57c7bb510f6035fcff3f26005aaf5",
+    "file": "assets/0f0e5d24ad83ce367195250d0461fb5a6807506525280b14c9d534f3d8e954b3.css",
+    "bytes": 25751,
+    "sha256": "0f0e5d24ad83ce367195250d0461fb5a6807506525280b14c9d534f3d8e954b3"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/global/et-divi-customizer-global.min.css?digest=c09c142de87f0e0576325e18de42f883",
+    "file": "assets/c6cdd31c5a62361f0537c7fd9c12fc25a29a6c5011714002691ae82577a79dad.css",
+    "bytes": 3192,
+    "sha256": "c6cdd31c5a62361f0537c7fd9c12fc25a29a6c5011714002691ae82577a79dad"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/themes/Divi/js/scripts.min.js",
+    "file": "assets/99ba6db8522de562ccf84562b9f0c25da483393a9ed100bbd82c1478185f5f71.js",
+    "bytes": 369288,
+    "sha256": "99ba6db8522de562ccf84562b9f0c25da483393a9ed100bbd82c1478185f5f71"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/uploads/hummingbird-assets/wphb-2f4517520c12daa4382f5872a7eafa14.js",
+    "file": "assets/452081fa47fb2174a57be91abda174765aaa421b18cf9551dca927fa725fc24a.js",
+    "bytes": 206386,
+    "sha256": "452081fa47fb2174a57be91abda174765aaa421b18cf9551dca927fa725fc24a"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/uploads/hummingbird-assets/wphb-31ab7fbd908534f3fdcbfb5cae0cd22a.js",
+    "file": "assets/e99bfee7bd05ecfa8668fd0e07db78ef8bb8adc8192329f98dc10e6157e89005.js",
+    "bytes": 3748,
+    "sha256": "e99bfee7bd05ecfa8668fd0e07db78ef8bb8adc8192329f98dc10e6157e89005"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/uploads/hummingbird-assets/wphb-4aacb8c7271ec74deaa01162a28573b6.js",
+    "file": "assets/cabf57a8ae09ce17b6425199e4402ba54a9492876c5fd02f87a37267d6c0f4de.js",
+    "bytes": 6853,
+    "sha256": "cabf57a8ae09ce17b6425199e4402ba54a9492876c5fd02f87a37267d6c0f4de"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/uploads/hummingbird-assets/wphb-685100b34f9ceff3291ad1f62adda889.js",
+    "file": "assets/84115b2844e5be4e89b36fb9038446858bad08fa79207a73869f76ce7624833d.js",
+    "bytes": 551,
+    "sha256": "84115b2844e5be4e89b36fb9038446858bad08fa79207a73869f76ce7624833d"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/uploads/hummingbird-assets/wphb-9b861cb8dc9fb04e27f71c7c3636d872.js",
+    "file": "assets/52102d7e623dc39c0c9de7eefd5980669756b161fc859175de5dc80379037ece.js",
+    "bytes": 1771,
+    "sha256": "52102d7e623dc39c0c9de7eefd5980669756b161fc859175de5dc80379037ece"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/uploads/hummingbird-assets/wphb-bbcd19939f4954f4fd13ea271b3a4e4b.js",
+    "file": "assets/61ebcb6ed79121f3a9fa940613680fb6c2c61b6e9e7478f33888457e7cf926d8.js",
+    "bytes": 1945,
+    "sha256": "61ebcb6ed79121f3a9fa940613680fb6c2c61b6e9e7478f33888457e7cf926d8"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/uploads/hummingbird-assets/wphb-d0c47e59dfd65252508d5bfd7db4af1c.js",
+    "file": "assets/5c2147d95ac342500c1d984d1a729c1d809e50822dc9bc4fa67fe26ad09a98c3.js",
+    "bytes": 5739,
+    "sha256": "5c2147d95ac342500c1d984d1a729c1d809e50822dc9bc4fa67fe26ad09a98c3"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/uploads/hummingbird-assets/wphb-eb3f18dbf2fd1d5f93deaf159e0f8663.css",
+    "file": "assets/07e6085ebda04919a8c89d158fdfe87781555c476627cc9e59d6368ad4ce676e.css",
+    "bytes": 1726,
+    "sha256": "07e6085ebda04919a8c89d158fdfe87781555c476627cc9e59d6368ad4ce676e"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-includes/js/comment-reply.min.js",
+    "file": "assets/f2cc60607c1d407e194dddc628e9fde74e56b9a60c4ba39d6b17a5e2629c83fb.js",
+    "bytes": 2950,
+    "sha256": "f2cc60607c1d407e194dddc628e9fde74e56b9a60c4ba39d6b17a5e2629c83fb"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-includes/js/jquery/jquery-migrate.min.js",
+    "file": "assets/5274f11e6fb32ae0cf2dfb9f8043272865c397a7c4223b4cfa7d50ea52fbde89.js",
+    "bytes": 13577,
+    "sha256": "5274f11e6fb32ae0cf2dfb9f8043272865c397a7c4223b4cfa7d50ea52fbde89"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-includes/js/jquery/jquery.min.js",
+    "file": "assets/cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf.js",
+    "bytes": 87553,
+    "sha256": "cb6f2d32c49d1c2b25e9ffc9aaafa3f83075346c01bcd4ae6eb187392a4292cf"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-includes/js/mediaelement/mediaelement-and-player.min.js",
+    "file": "assets/b15c3ea03d50c2430490e7416733a254feea4237bb60b54181bd3473ebe4149f.js",
+    "bytes": 158005,
+    "sha256": "b15c3ea03d50c2430490e7416733a254feea4237bb60b54181bd3473ebe4149f"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-includes/js/mediaelement/mediaelement-migrate.min.js",
+    "file": "assets/6d161e98e47ae150b51211443eef37040fb6269dcf85ad2048548066dca99e6f.js",
+    "bytes": 1191,
+    "sha256": "6d161e98e47ae150b51211443eef37040fb6269dcf85ad2048548066dca99e6f"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-includes/js/mediaelement/wp-mediaelement.min.css",
+    "file": "assets/2e10d353ff038c2cad3492fc17801af3e6ef2669c9e9713bdb78b1dcb104c4fe.css",
+    "bytes": 4186,
+    "sha256": "2e10d353ff038c2cad3492fc17801af3e6ef2669c9e9713bdb78b1dcb104c4fe"
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-includes/js/mediaelement/wp-mediaelement.min.js",
+    "file": "assets/79cb399203843f65199bec32bc4abac5dfd20f141d3e4ec1424bf00c7108fa45.js",
+    "bytes": 1107,
+    "sha256": "79cb399203843f65199bec32bc4abac5dfd20f141d3e4ec1424bf00c7108fa45"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/1/et-divi-dynamic-tb-123-tb-126-tb-124-1.css",
+    "file": "assets/389965e63a38278791f3bf2351e668e44f7dbd7976af1fcd280d6027d88695e7.css",
+    "bytes": 142632,
+    "sha256": "389965e63a38278791f3bf2351e668e44f7dbd7976af1fcd280d6027d88695e7"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/2/et-divi-dynamic-tb-123-tb-124-2-late.css",
+    "file": "assets/d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577.css",
+    "bytes": 17855,
+    "sha256": "d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/64/et-divi-dynamic-tb-123-tb-124-64-late.css",
+    "file": "assets/1e62fa99b35d3051163b66349be69872456004b28e9dbc1b18be1692b9b44fb1.css",
+    "bytes": 30393,
+    "sha256": "1e62fa99b35d3051163b66349be69872456004b28e9dbc1b18be1692b9b44fb1"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/64/et-divi-dynamic-tb-123-tb-124-64.css",
+    "file": "assets/123343fe4e5e7452ddd582cdd4671779bbce60211d98c8f93fc7d0eec48268c9.css",
+    "bytes": 104083,
+    "sha256": "123343fe4e5e7452ddd582cdd4671779bbce60211d98c8f93fc7d0eec48268c9"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/66/et-divi-dynamic-tb-123-tb-124-66-late.css",
+    "file": "assets/d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577.css",
+    "bytes": 17855,
+    "sha256": "d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/66/et-divi-dynamic-tb-123-tb-124-66.css",
+    "file": "assets/0a39a4ee304679ff70f123f84b948faeab9e4d4fb4db8e7578123052464ec41c.css",
+    "bytes": 102153,
+    "sha256": "0a39a4ee304679ff70f123f84b948faeab9e4d4fb4db8e7578123052464ec41c"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/68/et-divi-dynamic-tb-123-tb-124-68-late.css",
+    "file": "assets/d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577.css",
+    "bytes": 17855,
+    "sha256": "d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/68/et-divi-dynamic-tb-123-tb-124-68.css",
+    "file": "assets/452d48172b8f183ea75b2fcd997ddebad1422924372f9cec244b785fe440b114.css",
+    "bytes": 101593,
+    "sha256": "452d48172b8f183ea75b2fcd997ddebad1422924372f9cec244b785fe440b114"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/70/et-divi-dynamic-tb-123-tb-124-70-late.css",
+    "file": "assets/d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577.css",
+    "bytes": 17855,
+    "sha256": "d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/70/et-divi-dynamic-tb-123-tb-124-70.css",
+    "file": "assets/f3bb9348767d339da56a8a886f9733dc74f29d2f331958a30195a2009c3beb66.css",
+    "bytes": 91991,
+    "sha256": "f3bb9348767d339da56a8a886f9733dc74f29d2f331958a30195a2009c3beb66"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/72/et-divi-dynamic-tb-123-tb-124-72-late.css",
+    "file": "assets/d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577.css",
+    "bytes": 17855,
+    "sha256": "d0ba700428a8c65b25d0cfc9c89541ded995d2babade746917f223c3ff66b577"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/72/et-divi-dynamic-tb-123-tb-124-72.css",
+    "file": "assets/b83d38b54dc21b0c4e8388620203548cfaefc295972f3994bacca1169e6d6990.css",
+    "bytes": 84823,
+    "sha256": "b83d38b54dc21b0c4e8388620203548cfaefc295972f3994bacca1169e6d6990"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/author/1/et-divi-dynamic-tb-123-tb-127-tb-124-late.css",
+    "file": "assets/1e62fa99b35d3051163b66349be69872456004b28e9dbc1b18be1692b9b44fb1.css",
+    "bytes": 30393,
+    "sha256": "1e62fa99b35d3051163b66349be69872456004b28e9dbc1b18be1692b9b44fb1"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/author/1/et-divi-dynamic-tb-123-tb-127-tb-124.css",
+    "file": "assets/83825d70243e0e8f6a6ffa4b27c4add2f729e934eeb1bb514686f1f4802ff41d.css",
+    "bytes": 144007,
+    "sha256": "83825d70243e0e8f6a6ffa4b27c4add2f729e934eeb1bb514686f1f4802ff41d"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/taxonomy/category/1/et-divi-dynamic-tb-123-tb-125-tb-124.css",
+    "file": "assets/3eb3417d48ca107d2082f136817771326d92f8d1a7cd1c4a1c0cfcc998d786c8.css",
+    "bytes": 141871,
+    "sha256": "3eb3417d48ca107d2082f136817771326d92f8d1a7cd1c4a1c0cfcc998d786c8"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-brands-400.eot",
+    "file": "assets/6128dd44fed3a046ff8d835d677e0a837c70c64dc1c944b7edfde04eb8d8b879.eot",
+    "bytes": 136822,
+    "sha256": "6128dd44fed3a046ff8d835d677e0a837c70c64dc1c944b7edfde04eb8d8b879"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-brands-400.svg",
+    "file": "assets/e2749cb24a77208abdd9fda35f0d14f091948c44d21f977c8048a3b13e4beccb.svg",
+    "bytes": 747545,
+    "sha256": "e2749cb24a77208abdd9fda35f0d14f091948c44d21f977c8048a3b13e4beccb"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-brands-400.ttf",
+    "file": "assets/404d6083193e569bc5c28c7b1bc0e13ece80c6e0f5a50ad8e9633f48f3c09155.ttf",
+    "bytes": 136516,
+    "sha256": "404d6083193e569bc5c28c7b1bc0e13ece80c6e0f5a50ad8e9633f48f3c09155"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-brands-400.woff",
+    "file": "assets/a0375c054a0041bd58e2a0bf7fa3df7c3904bfc4f790fd24e32ff3ee70fd0eef.woff",
+    "bytes": 92136,
+    "sha256": "a0375c054a0041bd58e2a0bf7fa3df7c3904bfc4f790fd24e32ff3ee70fd0eef"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-brands-400.woff2",
+    "file": "assets/71b3ce72680f4183d28db86b184542051fd533bb1146933233e4f6a20cf98cba.woff2",
+    "bytes": 78460,
+    "sha256": "71b3ce72680f4183d28db86b184542051fd533bb1146933233e4f6a20cf98cba"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-regular-400.eot",
+    "file": "assets/f9853ad337d523c0b35fe7ac306268a7035ce0ff7624710ed8b39c2b88b20a33.eot",
+    "bytes": 34350,
+    "sha256": "f9853ad337d523c0b35fe7ac306268a7035ce0ff7624710ed8b39c2b88b20a33"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-regular-400.svg",
+    "file": "assets/d42a64dc349a98075e8be12587943f2bd52065a8bb18960d7dc7390b535117e0.svg",
+    "bytes": 144714,
+    "sha256": "d42a64dc349a98075e8be12587943f2bd52065a8bb18960d7dc7390b535117e0"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-regular-400.ttf",
+    "file": "assets/5e811f0b32d488b9a183b77cfc7ac1ef44b3ea7aaed014e83975dfe597d221f6.ttf",
+    "bytes": 34052,
+    "sha256": "5e811f0b32d488b9a183b77cfc7ac1ef44b3ea7aaed014e83975dfe597d221f6"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-regular-400.woff",
+    "file": "assets/6799c999e422710f40f70a60a6138fc38106226c44d7bd1b1023f5bb65befef9.woff",
+    "bytes": 16772,
+    "sha256": "6799c999e422710f40f70a60a6138fc38106226c44d7bd1b1023f5bb65befef9"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-regular-400.woff2",
+    "file": "assets/ce20ed8a323117c8a718ff1ddc6dabb997373b575a8e896f2bf02b846c082c9d.woff2",
+    "bytes": 13548,
+    "sha256": "ce20ed8a323117c8a718ff1ddc6dabb997373b575a8e896f2bf02b846c082c9d"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-solid-900.eot",
+    "file": "assets/e0e3c4af28348d721f8af603595c15d273a56f2b03392f9a413255fe5635f536.eot",
+    "bytes": 204814,
+    "sha256": "e0e3c4af28348d721f8af603595c15d273a56f2b03392f9a413255fe5635f536"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-solid-900.svg",
+    "file": "assets/1a46e780ce5beb6507d62af8b20a92b33c8f042e87c612f4bbf8330bfc353419.svg",
+    "bytes": 917575,
+    "sha256": "1a46e780ce5beb6507d62af8b20a92b33c8f042e87c612f4bbf8330bfc353419"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-solid-900.ttf",
+    "file": "assets/2caded242c04139761742fe0cda7f6592df1b6686857532c8a7c2e2536b976e4.ttf",
+    "bytes": 204528,
+    "sha256": "2caded242c04139761742fe0cda7f6592df1b6686857532c8a7c2e2536b976e4"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-solid-900.woff",
+    "file": "assets/aab971ade1633ab836222074ceae0aad8a082d900908f27491b221d6e83998ca.woff",
+    "bytes": 104280,
+    "sha256": "aab971ade1633ab836222074ceae0aad8a082d900908f27491b221d6e83998ca"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/fontawesome/fa-solid-900.woff2",
+    "file": "assets/6b555920e358f8a25a422988b448615c33bcccb4f932e8331cebfc8e2a737fc7.woff2",
+    "bytes": 80300,
+    "sha256": "6b555920e358f8a25a422988b448615c33bcccb4f932e8331cebfc8e2a737fc7"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.eot",
+    "file": "assets/cf6d04a40db9a4b45f66768418911721fb0bc7f440a0bd08f6bc6c4492ac975c.eot",
+    "bytes": 92172,
+    "sha256": "cf6d04a40db9a4b45f66768418911721fb0bc7f440a0bd08f6bc6c4492ac975c"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.svg",
+    "file": "assets/639567f000acf215bbe0bf97270b6ef3db269d1f9245ae2f1dfdcc4e3759315c.svg",
+    "bytes": 299189,
+    "sha256": "639567f000acf215bbe0bf97270b6ef3db269d1f9245ae2f1dfdcc4e3759315c"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.ttf",
+    "file": "assets/e157a805df2257515250ff4c91e5abde50f7e0d9634946878dbb132159e0e97e.ttf",
+    "bytes": 92008,
+    "sha256": "e157a805df2257515250ff4c91e5abde50f7e0d9634946878dbb132159e0e97e"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/core/admin/fonts/modules/all/modules.woff",
+    "file": "assets/fe67b77ac7e0ef4b482dafb86adfa403db1b89a2f337d2dc8bd1278cfe975196.woff",
+    "bytes": 92084,
+    "sha256": "fe67b77ac7e0ef4b482dafb86adfa403db1b89a2f337d2dc8bd1278cfe975196"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/includes/builder/styles/images/preloader.gif",
+    "file": "assets/27422f830d71474144ea902369ce78d178d1ace4e38a029ba2e359b7b55b4176.gif",
+    "bytes": 9427,
+    "sha256": "27422f830d71474144ea902369ce78d178d1ace4e38a029ba2e359b7b55b4176"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/themes/Divi/includes/builder/styles/images/subscribe-loader.gif",
+    "file": "assets/ec94db5859fcee150eb22e089fe0305e55fd528510578de1b54646890a5c0f05.gif",
+    "bytes": 1422,
+    "sha256": "ec94db5859fcee150eb22e089fe0305e55fd528510578de1b54646890a5c0f05"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-028e121e-5118-4c7a-b0f7-707e74b5cf5f-800x1080-480x648.jpg",
+    "file": "wp-content/uploads/2025/03/0-028e121e-5118-4c7a-b0f7-707e74b5cf5f-800x1080-480x648.jpg",
+    "bytes": 52493,
+    "sha256": "16712ef90aa5cbbda6eca2a13c026728622faa8013cb3c3a92139676bb0e2b09"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-028e121e-5118-4c7a-b0f7-707e74b5cf5f-800x1080.jpg",
+    "file": "wp-content/uploads/2025/03/0-028e121e-5118-4c7a-b0f7-707e74b5cf5f-800x1080.jpg",
+    "bytes": 110938,
+    "sha256": "dd08895524cc2ff36d6b938d1ab8230cce260c261e1c10e27d25cb10b9e23bdc"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-09489e3d-b55d-4d9b-8482-e6079178008c-1080x600-480x267.jpg",
+    "file": "wp-content/uploads/2025/03/0-09489e3d-b55d-4d9b-8482-e6079178008c-1080x600-480x267.jpg",
+    "bytes": 19770,
+    "sha256": "981a5cea309e82b2860c642d45f57038aa55b68912834fe9990ea56b1877a562"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-09489e3d-b55d-4d9b-8482-e6079178008c-1080x600-980x544.jpg",
+    "file": "wp-content/uploads/2025/03/0-09489e3d-b55d-4d9b-8482-e6079178008c-1080x600-980x544.jpg",
+    "bytes": 56407,
+    "sha256": "60f09898b63e0d812e804ee38555cfad3f682daf367758440f1e5196b54dfe8a"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-09489e3d-b55d-4d9b-8482-e6079178008c-1080x600.jpg",
+    "file": "wp-content/uploads/2025/03/0-09489e3d-b55d-4d9b-8482-e6079178008c-1080x600.jpg",
+    "bytes": 63106,
+    "sha256": "a3a92fc1883cd2743e99f91ff193dcd4758d2f528b384a80080f0d27932cf660"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-094b7e2e-46d9-40d6-af68-f1151fb95def-800x600-480x360.jpg",
+    "file": "wp-content/uploads/2025/03/0-094b7e2e-46d9-40d6-af68-f1151fb95def-800x600-480x360.jpg",
+    "bytes": 35715,
+    "sha256": "fed08fc28afe1674774eb6b9f07cbb6585fbd2110c3cce41f08231a2539c535e"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-094b7e2e-46d9-40d6-af68-f1151fb95def-800x600.jpg",
+    "file": "wp-content/uploads/2025/03/0-094b7e2e-46d9-40d6-af68-f1151fb95def-800x600.jpg",
+    "bytes": 80148,
+    "sha256": "08b38e3df4320158feaebce34c87261472c485c3b33175674bb452053a8c3a0d"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-0bf2e101-095c-41a9-aa10-1ad6e64f5b3e-800x1080-480x648.jpg",
+    "file": "wp-content/uploads/2025/03/0-0bf2e101-095c-41a9-aa10-1ad6e64f5b3e-800x1080-480x648.jpg",
+    "bytes": 41292,
+    "sha256": "35b7ff86fc4bc7ff05a625268c9f7d5e5382d5f50316ba3af0bd9bfb4fa1b321"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-0bf2e101-095c-41a9-aa10-1ad6e64f5b3e-800x1080.jpg",
+    "file": "wp-content/uploads/2025/03/0-0bf2e101-095c-41a9-aa10-1ad6e64f5b3e-800x1080.jpg",
+    "bytes": 84515,
+    "sha256": "9d2bc12c03b658fadc88b9ffe84f5915eaf1e8bb411c4ef6701e35105290e096"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-1a204731-d91b-4e23-adb2-38b5fb277aad-1080x600-480x267.jpg",
+    "file": "wp-content/uploads/2025/03/0-1a204731-d91b-4e23-adb2-38b5fb277aad-1080x600-480x267.jpg",
+    "bytes": 23519,
+    "sha256": "3692eb799e02a034e8da3c6dddba9f6b63e740a391003ee21983061becb64294"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-1a204731-d91b-4e23-adb2-38b5fb277aad-1080x600-980x544.jpg",
+    "file": "wp-content/uploads/2025/03/0-1a204731-d91b-4e23-adb2-38b5fb277aad-1080x600-980x544.jpg",
+    "bytes": 63262,
+    "sha256": "e678c237defed48763676d59f78cc9b08212e06ce2ffa97e282938d5ae444717"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-1a204731-d91b-4e23-adb2-38b5fb277aad-1080x600.jpg",
+    "file": "wp-content/uploads/2025/03/0-1a204731-d91b-4e23-adb2-38b5fb277aad-1080x600.jpg",
+    "bytes": 68911,
+    "sha256": "16c5de4c3e3a8b179f6fbe3d0351b5a829bf7c3817d0ee7cdd07393f8bd8b245"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-660ddc51-9fe7-4333-ab78-225448ca297d-800x800-480x480.jpg",
+    "file": "wp-content/uploads/2025/03/0-660ddc51-9fe7-4333-ab78-225448ca297d-800x800-480x480.jpg",
+    "bytes": 41035,
+    "sha256": "d7f13809c2f720dc7268ce872fa40e74fcfc57170b7239a2aec229fec38470de"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-660ddc51-9fe7-4333-ab78-225448ca297d-800x800.jpg",
+    "file": "wp-content/uploads/2025/03/0-660ddc51-9fe7-4333-ab78-225448ca297d-800x800.jpg",
+    "bytes": 95122,
+    "sha256": "82574a6232ad34c62f94a90b7f8ae1d84373ae7e52038e4d2ad1447c0d3c2a22"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-6683b022-af54-4823-996d-91f786e5be30-800x800-480x480.jpg",
+    "file": "wp-content/uploads/2025/03/0-6683b022-af54-4823-996d-91f786e5be30-800x800-480x480.jpg",
+    "bytes": 51178,
+    "sha256": "9c5037437a7c66f7fb1b85074697de9c8b507507040bdba41aeca247424b0a42"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-6683b022-af54-4823-996d-91f786e5be30-800x800.jpg",
+    "file": "wp-content/uploads/2025/03/0-6683b022-af54-4823-996d-91f786e5be30-800x800.jpg",
+    "bytes": 117906,
+    "sha256": "3174eafa5383794d93e6ef9cfae913a914145d803594f0cab13eeffeee8b5a95"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-68ae6450-7108-41ae-b225-047e7a005d38-800x1080.jpg",
+    "file": "wp-content/uploads/2025/03/0-68ae6450-7108-41ae-b225-047e7a005d38-800x1080.jpg",
+    "bytes": 82875,
+    "sha256": "c7c67ee0ff7849649e6253dab3618ad5cc31762490896de1fd93c37c31025e3c"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-987ccd3d-9cf3-4026-bc52-163e1eebec89-800x800-480x480.jpg",
+    "file": "wp-content/uploads/2025/03/0-987ccd3d-9cf3-4026-bc52-163e1eebec89-800x800-480x480.jpg",
+    "bytes": 38995,
+    "sha256": "a540c06235587c1bc0bb3fd2a8d67008153d6cb071cc2a0277ebc93e605f0f6b"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-987ccd3d-9cf3-4026-bc52-163e1eebec89-800x800.jpg",
+    "file": "wp-content/uploads/2025/03/0-987ccd3d-9cf3-4026-bc52-163e1eebec89-800x800.jpg",
+    "bytes": 95877,
+    "sha256": "99a38442ab02505aa4ca0dcc628d970ea9f8bd122a88f06ced2ea4ad43d3d381"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-d0f23514-d315-4f78-baff-dbf280d69913-1600x1080.jpg",
+    "file": "wp-content/uploads/2025/03/0-d0f23514-d315-4f78-baff-dbf280d69913-1600x1080.jpg",
+    "bytes": 165855,
+    "sha256": "74d081493dec0ff08d7ae2b41a4e22db1944d601af36dd4132f74033738d24bd"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-d36c49c9-d40b-451e-b207-306eea6e0996-800x800-480x480.jpg",
+    "file": "wp-content/uploads/2025/03/0-d36c49c9-d40b-451e-b207-306eea6e0996-800x800-480x480.jpg",
+    "bytes": 46390,
+    "sha256": "de63657942546facc6c2a892922f52e3e020d34eb8c7dc6abe5fd04cfb3b79c8"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-d36c49c9-d40b-451e-b207-306eea6e0996-800x800.jpg",
+    "file": "wp-content/uploads/2025/03/0-d36c49c9-d40b-451e-b207-306eea6e0996-800x800.jpg",
+    "bytes": 115956,
+    "sha256": "57387f6635b49c71ddd1f7410a16ac65751dfaa09dbead963838b7149d545e20"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-d3f59a10-2da3-4387-a989-c2d32c4f20a2-1080x600-480x267.jpg",
+    "file": "wp-content/uploads/2025/03/0-d3f59a10-2da3-4387-a989-c2d32c4f20a2-1080x600-480x267.jpg",
+    "bytes": 17680,
+    "sha256": "9ca569bf0178ac751e2799e320bdeb4d43363e36aa5ae22e853535f7e02005ca"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-d3f59a10-2da3-4387-a989-c2d32c4f20a2-1080x600-980x544.jpg",
+    "file": "wp-content/uploads/2025/03/0-d3f59a10-2da3-4387-a989-c2d32c4f20a2-1080x600-980x544.jpg",
+    "bytes": 47539,
+    "sha256": "54598781b03a896865e5a6f13dd1222deb5caa6b132d8e121bff91d0e87b3da2"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-d3f59a10-2da3-4387-a989-c2d32c4f20a2-1080x600.jpg",
+    "file": "wp-content/uploads/2025/03/0-d3f59a10-2da3-4387-a989-c2d32c4f20a2-1080x600.jpg",
+    "bytes": 51567,
+    "sha256": "0a589ccddb8e7e16aa485d834214722e84ca49b5fad69d7061a4f42153f41406"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/new-portrait-12-800x800-1-800x800-480x480.jpg",
+    "file": "wp-content/uploads/2025/03/new-portrait-12-800x800-1-800x800-480x480.jpg",
+    "bytes": 39048,
+    "sha256": "15c3f1a1634ccdf53baab1ac52237da2244c2818f76a9045af20d971ae59dbfb"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/new-portrait-12-800x800-1-800x800.jpg",
+    "file": "wp-content/uploads/2025/03/new-portrait-12-800x800-1-800x800.jpg",
+    "bytes": 79000,
+    "sha256": "d80148f659e7a8099377d1df081096eb0bdb1957b3f0e8c7751b15cf383b0cc4"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/new-portrait-8-800x800-1-1-800x800-480x480.jpg",
+    "file": "wp-content/uploads/2025/03/new-portrait-8-800x800-1-1-800x800-480x480.jpg",
+    "bytes": 42944,
+    "sha256": "d2a48c0aa79ab903fd8afe92f3b0e9d29c33ead0b4b01a27a7fb125107036898"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/new-portrait-8-800x800-1-1-800x800.jpg",
+    "file": "wp-content/uploads/2025/03/new-portrait-8-800x800-1-1-800x800.jpg",
+    "bytes": 108416,
+    "sha256": "230efc715a88bf10f6949f9c48724c8ca25f9c8fc9a4255f9de4f770a7462f57"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-includes/blocks/paragraph/style.min.css",
+    "file": "assets/622f970d122913e7a6707d8be35940b9417f061eb64b21c3bf1b01b76bfccd62.css",
+    "bytes": 655,
+    "sha256": "622f970d122913e7a6707d8be35940b9417f061eb64b21c3bf1b01b76bfccd62"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-includes/blocks/quote/style.min.css",
+    "file": "assets/64b45ce7e07ddda5425b8e14c38b5cde9ded12764b1b13a3aa60fffdc34addbd.css",
+    "bytes": 699,
+    "sha256": "64b45ce7e07ddda5425b8e14c38b5cde9ded12764b1b13a3aa60fffdc34addbd"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-includes/blocks/quote/theme.min.css",
+    "file": "assets/a8297149e2638718ce90a6625f35608c38efba0873709f803e044c93caa68d62.css",
+    "bytes": 492,
+    "sha256": "a8297149e2638718ce90a6625f35608c38efba0873709f803e044c93caa68d62"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css",
+    "file": "assets/b7908a015a567ec2363011df2475368dbff34360e9da3fdff50604d6395fb646.css",
+    "bytes": 11256,
+    "sha256": "b7908a015a567ec2363011df2475368dbff34360e9da3fdff50604d6395fb646"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhobQ6g-.woff",
+    "file": "assets/b8c7f5df1b752fd9baf8dccff9cf4472c86bebab7260034a78aeaf1287c6c91d.woff",
+    "bytes": 106912,
+    "sha256": "b8c7f5df1b752fd9baf8dccff9cf4472c86bebab7260034a78aeaf1287c6c91d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhobQ6g4.woff2",
+    "file": "assets/9ed6c7a9aa05ba0f4089480ec0de1970fc6b8e17132a833b6e301e8c0a9542d8.woff2",
+    "bytes": 83812,
+    "sha256": "9ed6c7a9aa05ba0f4089480ec0de1970fc6b8e17132a833b6e301e8c0a9542d8"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhobQ6g9.ttf",
+    "file": "assets/580989add98a99afb901effe802efa66b45c073f90c267bcd7bf5c4657100b80.ttf",
+    "bytes": 220912,
+    "sha256": "580989add98a99afb901effe802efa66b45c073f90c267bcd7bf5c4657100b80"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RKg-.woff",
+    "file": "assets/c8211a75b8c8d140cbdb68100f64096e9591400e608afc8ab4ea92aa97faf12c.woff",
+    "bytes": 96604,
+    "sha256": "c8211a75b8c8d140cbdb68100f64096e9591400e608afc8ab4ea92aa97faf12c"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RKg4.woff2",
+    "file": "assets/1d8fbdbccff68761706f543582cb3f98e1b2989ba47c04289bc6cd46ee781e48.woff2",
+    "bytes": 75644,
+    "sha256": "1d8fbdbccff68761706f543582cb3f98e1b2989ba47c04289bc6cd46ee781e48"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RKg9.ttf",
+    "file": "assets/300315cc82352dc2fad308be7b94afc099515692c6a460a3551ee424d212a9ee.ttf",
+    "bytes": 220136,
+    "sha256": "300315cc82352dc2fad308be7b94afc099515692c6a460a3551ee424d212a9ee"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhpFRKg-.woff",
+    "file": "assets/183ec08485a5a8fb720292597d31d97f213502f7c9e248fee79c3bd9c381c5c0.woff",
+    "bytes": 106528,
+    "sha256": "183ec08485a5a8fb720292597d31d97f213502f7c9e248fee79c3bd9c381c5c0"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhpFRKg4.woff2",
+    "file": "assets/1faba6e49a3fae5fcbc919f4b3b78e4af2783e355389d017138c8a82ec39598b.woff2",
+    "bytes": 83508,
+    "sha256": "1faba6e49a3fae5fcbc919f4b3b78e4af2783e355389d017138c8a82ec39598b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhpFRKg9.ttf",
+    "file": "assets/6cbc8281cb214522c1a4fbc181a24e013033276e9d1aee72746d508b7369e817.ttf",
+    "bytes": 220280,
+    "sha256": "6cbc8281cb214522c1a4fbc181a24e013033276e9d1aee72746d508b7369e817"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ6g-.woff",
+    "file": "assets/b3450be2b43a1dfc9a3240318eb35c902bc5914038f12a2fbbfe7abfaca4f25f.woff",
+    "bytes": 97496,
+    "sha256": "b3450be2b43a1dfc9a3240318eb35c902bc5914038f12a2fbbfe7abfaca4f25f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ6g4.woff2",
+    "file": "assets/f9c72008ac9f62312bfa7122df71f4472066fcb986c407bf1faefded87a37cbc.woff2",
+    "bytes": 76204,
+    "sha256": "f9c72008ac9f62312bfa7122df71f4472066fcb986c407bf1faefded87a37cbc"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ6g9.ttf",
+    "file": "assets/20cce584e83aebf7f7188abf9e3b47c20d84d7cfdd3450b2f97063c187a85aae.ttf",
+    "bytes": 220108,
+    "sha256": "20cce584e83aebf7f7188abf9e3b47c20d84d7cfdd3450b2f97063c187a85aae"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQqg-.woff",
+    "file": "assets/7a3e06d95bc0e4eb600a5da90906777ba5ffc80f727fe845538ee990fa19a3b1.woff",
+    "bytes": 97252,
+    "sha256": "7a3e06d95bc0e4eb600a5da90906777ba5ffc80f727fe845538ee990fa19a3b1"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQqg4.woff2",
+    "file": "assets/301fccb1aa7e7bcd6e18cfdf20c9e7f872ddd9adb52b5f0574e5ad0d71a24f24.woff2",
+    "bytes": 76004,
+    "sha256": "301fccb1aa7e7bcd6e18cfdf20c9e7f872ddd9adb52b5f0574e5ad0d71a24f24"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQqg9.ttf",
+    "file": "assets/76f387716fbea7e987fa630f903525c7df895a6986ed786aaa1a007008f2b9fe.ttf",
+    "bytes": 220824,
+    "sha256": "76f387716fbea7e987fa630f903525c7df895a6986ed786aaa1a007008f2b9fe"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqpQ6g-.woff",
+    "file": "assets/de657cfda1d621086c782854f6c457488e76952a6ef0ab89a8eaa80b67655ac9.woff",
+    "bytes": 106360,
+    "sha256": "de657cfda1d621086c782854f6c457488e76952a6ef0ab89a8eaa80b67655ac9"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqpQ6g4.woff2",
+    "file": "assets/8b4c4cdd5512019c7379a8d7ba56aa8d50ef5d179f7486e10ad4d09e85fbc79e.woff2",
+    "bytes": 83260,
+    "sha256": "8b4c4cdd5512019c7379a8d7ba56aa8d50ef5d179f7486e10ad4d09e85fbc79e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqpQ6g9.ttf",
+    "file": "assets/d9ee11b5d21f45dfd8f50d8ef38668f8c3e795e6873cb38215d88412765aa674.ttf",
+    "bytes": 220252,
+    "sha256": "d9ee11b5d21f45dfd8f50d8ef38668f8c3e795e6873cb38215d88412765aa674"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhrFQ6g-.woff",
+    "file": "assets/c1c18b14c301d08f68f17cc8fd547b91fae5fbc194f2322ae472f07546ddec12.woff",
+    "bytes": 107008,
+    "sha256": "c1c18b14c301d08f68f17cc8fd547b91fae5fbc194f2322ae472f07546ddec12"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhrFQ6g4.woff2",
+    "file": "assets/4cd84b7d4c12a9d71cd00b45523ce737ddca471ac40873e79c25f2b53f5bfb2b.woff2",
+    "bytes": 84040,
+    "sha256": "4cd84b7d4c12a9d71cd00b45523ce737ddca471ac40873e79c25f2b53f5bfb2b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhrFQ6g9.ttf",
+    "file": "assets/28ca770dbebcb4fdbb84c476a16ab754bfec3eaedabe7cddf8bf7d1b3e019bfd.ttf",
+    "bytes": 220780,
+    "sha256": "28ca770dbebcb4fdbb84c476a16ab754bfec3eaedabe7cddf8bf7d1b3e019bfd"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlzAA.ttf",
+    "file": "assets/6f7a8c4219e021ff7c9131bc5f1f7af97bcd1436a59578d444a8cb92e9791742.ttf",
+    "bytes": 205292,
+    "sha256": "6f7a8c4219e021ff7c9131bc5f1f7af97bcd1436a59578d444a8cb92e9791742"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlzAw.woff",
+    "file": "assets/83822af07d297614adf27dc4643e0f6fc5f26411bb5349ec4fdada73ec0624d4.woff",
+    "bytes": 98768,
+    "sha256": "83822af07d297614adf27dc4643e0f6fc5f26411bb5349ec4fdada73ec0624d4"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlzBQ.woff2",
+    "file": "assets/97d4a3a69c6fd0280fd8aab77b5447a278661799cdc22622ecbd928469de064e.woff2",
+    "bytes": 76384,
+    "sha256": "97d4a3a69c6fd0280fd8aab77b5447a278661799cdc22622ecbd928469de064e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6lhzAA.ttf",
+    "file": "assets/cd99968626da7c327e60b2451ef6f54cbccd083a12208c8f322f0de164a416a0.ttf",
+    "bytes": 205732,
+    "sha256": "cd99968626da7c327e60b2451ef6f54cbccd083a12208c8f322f0de164a416a0"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6lhzAw.woff",
+    "file": "assets/51b264f75c6e3fa14274184aed4a4d4cca03123b7063b308ede1602a6c7b9b7b.woff",
+    "bytes": 87604,
+    "sha256": "51b264f75c6e3fa14274184aed4a4d4cca03123b7063b308ede1602a6c7b9b7b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6lhzBQ.woff2",
+    "file": "assets/b9b3c6ef0afa2c40617f2bfe8a1771a0334803f93c72b6e845ea34ea8a1a586b.woff2",
+    "bytes": 67720,
+    "sha256": "b9b3c6ef0afa2c40617f2bfe8a1771a0334803f93c72b6e845ea34ea8a1a586b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llzAA.ttf",
+    "file": "assets/6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16.ttf",
+    "bytes": 205252,
+    "sha256": "6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llzAw.woff",
+    "file": "assets/5a0937ca93a777797a41e002d665bf3106f3dff72dd2d47e657ad95744dcd27a.woff",
+    "bytes": 90568,
+    "sha256": "5a0937ca93a777797a41e002d665bf3106f3dff72dd2d47e657ad95744dcd27a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llzBQ.woff2",
+    "file": "assets/dbc9fe8e91209eafb0866dbd253f231f0548e5dca6a761de0cdeb1e7b0c8de28.woff2",
+    "bytes": 69868,
+    "sha256": "dbc9fe8e91209eafb0866dbd253f231f0548e5dca6a761de0cdeb1e7b0c8de28"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5zAA.ttf",
+    "file": "assets/e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100.ttf",
+    "bytes": 205220,
+    "sha256": "e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5zAw.woff",
+    "file": "assets/57f414b5ad0e96e21341303f7b955ae06745c8942dcb71baeeef315f741ea441.woff",
+    "bytes": 89400,
+    "sha256": "57f414b5ad0e96e21341303f7b955ae06745c8942dcb71baeeef315f741ea441"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5zBQ.woff2",
+    "file": "assets/af925a2a7c19b4bb8f17298b363ea62d3c59d99c183beba5cb8b9bbf68d2767a.woff2",
+    "bytes": 69424,
+    "sha256": "af925a2a7c19b4bb8f17298b363ea62d3c59d99c183beba5cb8b9bbf68d2767a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5zAA.ttf",
+    "file": "assets/5311c66fd6d04ae45671236f7eae667b671c06c1dc7e88d52c206e5fadd0fb21.ttf",
+    "bytes": 205284,
+    "sha256": "5311c66fd6d04ae45671236f7eae667b671c06c1dc7e88d52c206e5fadd0fb21"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5zAw.woff",
+    "file": "assets/0e5e52fc0da0a89296d9d6cc03b510b8bce27f188bb5992fa4caf45254d13844.woff",
+    "bytes": 99020,
+    "sha256": "0e5e52fc0da0a89296d9d6cc03b510b8bce27f188bb5992fa4caf45254d13844"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5zBQ.woff2",
+    "file": "assets/5fdbdb0bfc65d0de6094aae930ab6bf43be728aaca78261d2a4f78402e5cbdfa.woff2",
+    "bytes": 76564,
+    "sha256": "5fdbdb0bfc65d0de6094aae930ab6bf43be728aaca78261d2a4f78402e5cbdfa"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDallzAA.ttf",
+    "file": "assets/ab5bd3334b41eede1abfdab38d7045c04d8895cd5bb125f343ced16259c6b310.ttf",
+    "bytes": 205976,
+    "sha256": "ab5bd3334b41eede1abfdab38d7045c04d8895cd5bb125f343ced16259c6b310"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDallzAw.woff",
+    "file": "assets/77ea2367d18c8104da46381b348b5cf6c27ac13f80cffeb5c15cb3e662437957.woff",
+    "bytes": 98600,
+    "sha256": "77ea2367d18c8104da46381b348b5cf6c27ac13f80cffeb5c15cb3e662437957"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDallzBQ.woff2",
+    "file": "assets/494abdfbf14865ecdc1a0ddd7cda1e4a0585022e7bb4b7190e8759f1a8ce41a7.woff2",
+    "bytes": 76916,
+    "sha256": "494abdfbf14865ecdc1a0ddd7cda1e4a0585022e7bb4b7190e8759f1a8ce41a7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDtFlzAA.ttf",
+    "file": "assets/bd9937de719dc94e23f75fc503f9b342a9bfafb1689f57345259445826e405b6.ttf",
+    "bytes": 205864,
+    "sha256": "bd9937de719dc94e23f75fc503f9b342a9bfafb1689f57345259445826e405b6"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDtFlzAw.woff",
+    "file": "assets/d8c1f29ed196765a0576a07c7860cecab521506959f83fef13a31279f3946619.woff",
+    "bytes": 99168,
+    "sha256": "d8c1f29ed196765a0576a07c7860cecab521506959f83fef13a31279f3946619"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v21/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDtFlzBQ.woff2",
+    "file": "assets/44cf9390f8962422b9b5d07623c6d1856d6cb01a7baec430c317fe8da6dad067.woff2",
+    "bytes": 76888,
+    "sha256": "44cf9390f8962422b9b5d07623c6d1856d6cb01a7baec430c317fe8da6dad067"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhobQ6g-.woff",
+    "file": "assets/b8c7f5df1b752fd9baf8dccff9cf4472c86bebab7260034a78aeaf1287c6c91d.woff",
+    "bytes": 106912,
+    "sha256": "b8c7f5df1b752fd9baf8dccff9cf4472c86bebab7260034a78aeaf1287c6c91d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhobQ6g4.woff2",
+    "file": "assets/9ed6c7a9aa05ba0f4089480ec0de1970fc6b8e17132a833b6e301e8c0a9542d8.woff2",
+    "bytes": 83812,
+    "sha256": "9ed6c7a9aa05ba0f4089480ec0de1970fc6b8e17132a833b6e301e8c0a9542d8"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhobQ6g9.ttf",
+    "file": "assets/580989add98a99afb901effe802efa66b45c073f90c267bcd7bf5c4657100b80.ttf",
+    "bytes": 220912,
+    "sha256": "580989add98a99afb901effe802efa66b45c073f90c267bcd7bf5c4657100b80"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RKg-.woff",
+    "file": "assets/c8211a75b8c8d140cbdb68100f64096e9591400e608afc8ab4ea92aa97faf12c.woff",
+    "bytes": 96604,
+    "sha256": "c8211a75b8c8d140cbdb68100f64096e9591400e608afc8ab4ea92aa97faf12c"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RKg4.woff2",
+    "file": "assets/1d8fbdbccff68761706f543582cb3f98e1b2989ba47c04289bc6cd46ee781e48.woff2",
+    "bytes": 75644,
+    "sha256": "1d8fbdbccff68761706f543582cb3f98e1b2989ba47c04289bc6cd46ee781e48"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhp8RKg9.ttf",
+    "file": "assets/300315cc82352dc2fad308be7b94afc099515692c6a460a3551ee424d212a9ee.ttf",
+    "bytes": 220136,
+    "sha256": "300315cc82352dc2fad308be7b94afc099515692c6a460a3551ee424d212a9ee"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhpFRKg-.woff",
+    "file": "assets/183ec08485a5a8fb720292597d31d97f213502f7c9e248fee79c3bd9c381c5c0.woff",
+    "bytes": 106528,
+    "sha256": "183ec08485a5a8fb720292597d31d97f213502f7c9e248fee79c3bd9c381c5c0"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhpFRKg4.woff2",
+    "file": "assets/1faba6e49a3fae5fcbc919f4b3b78e4af2783e355389d017138c8a82ec39598b.woff2",
+    "bytes": 83508,
+    "sha256": "1faba6e49a3fae5fcbc919f4b3b78e4af2783e355389d017138c8a82ec39598b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhpFRKg9.ttf",
+    "file": "assets/6cbc8281cb214522c1a4fbc181a24e013033276e9d1aee72746d508b7369e817.ttf",
+    "bytes": 220280,
+    "sha256": "6cbc8281cb214522c1a4fbc181a24e013033276e9d1aee72746d508b7369e817"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ6g-.woff",
+    "file": "assets/b3450be2b43a1dfc9a3240318eb35c902bc5914038f12a2fbbfe7abfaca4f25f.woff",
+    "bytes": 97496,
+    "sha256": "b3450be2b43a1dfc9a3240318eb35c902bc5914038f12a2fbbfe7abfaca4f25f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ6g4.woff2",
+    "file": "assets/f9c72008ac9f62312bfa7122df71f4472066fcb986c407bf1faefded87a37cbc.woff2",
+    "bytes": 76204,
+    "sha256": "f9c72008ac9f62312bfa7122df71f4472066fcb986c407bf1faefded87a37cbc"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQ6g9.ttf",
+    "file": "assets/20cce584e83aebf7f7188abf9e3b47c20d84d7cfdd3450b2f97063c187a85aae.ttf",
+    "bytes": 220108,
+    "sha256": "20cce584e83aebf7f7188abf9e3b47c20d84d7cfdd3450b2f97063c187a85aae"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQqg-.woff",
+    "file": "assets/7a3e06d95bc0e4eb600a5da90906777ba5ffc80f727fe845538ee990fa19a3b1.woff",
+    "bytes": 97252,
+    "sha256": "7a3e06d95bc0e4eb600a5da90906777ba5ffc80f727fe845538ee990fa19a3b1"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQqg4.woff2",
+    "file": "assets/301fccb1aa7e7bcd6e18cfdf20c9e7f872ddd9adb52b5f0574e5ad0d71a24f24.woff2",
+    "bytes": 76004,
+    "sha256": "301fccb1aa7e7bcd6e18cfdf20c9e7f872ddd9adb52b5f0574e5ad0d71a24f24"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqbQqg9.ttf",
+    "file": "assets/76f387716fbea7e987fa630f903525c7df895a6986ed786aaa1a007008f2b9fe.ttf",
+    "bytes": 220824,
+    "sha256": "76f387716fbea7e987fa630f903525c7df895a6986ed786aaa1a007008f2b9fe"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqpQ6g-.woff",
+    "file": "assets/de657cfda1d621086c782854f6c457488e76952a6ef0ab89a8eaa80b67655ac9.woff",
+    "bytes": 106360,
+    "sha256": "de657cfda1d621086c782854f6c457488e76952a6ef0ab89a8eaa80b67655ac9"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqpQ6g4.woff2",
+    "file": "assets/8b4c4cdd5512019c7379a8d7ba56aa8d50ef5d179f7486e10ad4d09e85fbc79e.woff2",
+    "bytes": 83260,
+    "sha256": "8b4c4cdd5512019c7379a8d7ba56aa8d50ef5d179f7486e10ad4d09e85fbc79e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhqpQ6g9.ttf",
+    "file": "assets/d9ee11b5d21f45dfd8f50d8ef38668f8c3e795e6873cb38215d88412765aa674.ttf",
+    "bytes": 220252,
+    "sha256": "d9ee11b5d21f45dfd8f50d8ef38668f8c3e795e6873cb38215d88412765aa674"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhrFQ6g-.woff",
+    "file": "assets/c1c18b14c301d08f68f17cc8fd547b91fae5fbc194f2322ae472f07546ddec12.woff",
+    "bytes": 107008,
+    "sha256": "c1c18b14c301d08f68f17cc8fd547b91fae5fbc194f2322ae472f07546ddec12"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhrFQ6g4.woff2",
+    "file": "assets/4cd84b7d4c12a9d71cd00b45523ce737ddca471ac40873e79c25f2b53f5bfb2b.woff2",
+    "bytes": 84040,
+    "sha256": "4cd84b7d4c12a9d71cd00b45523ce737ddca471ac40873e79c25f2b53f5bfb2b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXEKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbM4jw8V78x9OWIhrFQ6g9.ttf",
+    "file": "assets/28ca770dbebcb4fdbb84c476a16ab754bfec3eaedabe7cddf8bf7d1b3e019bfd.ttf",
+    "bytes": 220780,
+    "sha256": "28ca770dbebcb4fdbb84c476a16ab754bfec3eaedabe7cddf8bf7d1b3e019bfd"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlzAA.ttf",
+    "file": "assets/6f7a8c4219e021ff7c9131bc5f1f7af97bcd1436a59578d444a8cb92e9791742.ttf",
+    "bytes": 205292,
+    "sha256": "6f7a8c4219e021ff7c9131bc5f1f7af97bcd1436a59578d444a8cb92e9791742"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlzAw.woff",
+    "file": "assets/83822af07d297614adf27dc4643e0f6fc5f26411bb5349ec4fdada73ec0624d4.woff",
+    "bytes": 98768,
+    "sha256": "83822af07d297614adf27dc4643e0f6fc5f26411bb5349ec4fdada73ec0624d4"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD2FlzBQ.woff2",
+    "file": "assets/97d4a3a69c6fd0280fd8aab77b5447a278661799cdc22622ecbd928469de064e.woff2",
+    "bytes": 76384,
+    "sha256": "97d4a3a69c6fd0280fd8aab77b5447a278661799cdc22622ecbd928469de064e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6lhzAA.ttf",
+    "file": "assets/cd99968626da7c327e60b2451ef6f54cbccd083a12208c8f322f0de164a416a0.ttf",
+    "bytes": 205732,
+    "sha256": "cd99968626da7c327e60b2451ef6f54cbccd083a12208c8f322f0de164a416a0"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6lhzAw.woff",
+    "file": "assets/51b264f75c6e3fa14274184aed4a4d4cca03123b7063b308ede1602a6c7b9b7b.woff",
+    "bytes": 87604,
+    "sha256": "51b264f75c6e3fa14274184aed4a4d4cca03123b7063b308ede1602a6c7b9b7b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6lhzBQ.woff2",
+    "file": "assets/b9b3c6ef0afa2c40617f2bfe8a1771a0334803f93c72b6e845ea34ea8a1a586b.woff2",
+    "bytes": 67720,
+    "sha256": "b9b3c6ef0afa2c40617f2bfe8a1771a0334803f93c72b6e845ea34ea8a1a586b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llzAA.ttf",
+    "file": "assets/6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16.ttf",
+    "bytes": 205252,
+    "sha256": "6dbe082463cf749cfa057d45c3048c90f4df031496498e5b5bdfd0b6babb9d16"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llzAw.woff",
+    "file": "assets/5a0937ca93a777797a41e002d665bf3106f3dff72dd2d47e657ad95744dcd27a.woff",
+    "bytes": 90568,
+    "sha256": "5a0937ca93a777797a41e002d665bf3106f3dff72dd2d47e657ad95744dcd27a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llzBQ.woff2",
+    "file": "assets/dbc9fe8e91209eafb0866dbd253f231f0548e5dca6a761de0cdeb1e7b0c8de28.woff2",
+    "bytes": 69868,
+    "sha256": "dbc9fe8e91209eafb0866dbd253f231f0548e5dca6a761de0cdeb1e7b0c8de28"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5zAA.ttf",
+    "file": "assets/e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100.ttf",
+    "bytes": 205220,
+    "sha256": "e129a20e8ff7c907ffd07124b573e88c323b7b18afc934d4aa539a3e0f2fe100"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5zAw.woff",
+    "file": "assets/57f414b5ad0e96e21341303f7b955ae06745c8942dcb71baeeef315f741ea441.woff",
+    "bytes": 89400,
+    "sha256": "57f414b5ad0e96e21341303f7b955ae06745c8942dcb71baeeef315f741ea441"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDDV5zBQ.woff2",
+    "file": "assets/af925a2a7c19b4bb8f17298b363ea62d3c59d99c183beba5cb8b9bbf68d2767a.woff2",
+    "bytes": 69424,
+    "sha256": "af925a2a7c19b4bb8f17298b363ea62d3c59d99c183beba5cb8b9bbf68d2767a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5zAA.ttf",
+    "file": "assets/5311c66fd6d04ae45671236f7eae667b671c06c1dc7e88d52c206e5fadd0fb21.ttf",
+    "bytes": 205284,
+    "sha256": "5311c66fd6d04ae45671236f7eae667b671c06c1dc7e88d52c206e5fadd0fb21"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5zAw.woff",
+    "file": "assets/0e5e52fc0da0a89296d9d6cc03b510b8bce27f188bb5992fa4caf45254d13844.woff",
+    "bytes": 99020,
+    "sha256": "0e5e52fc0da0a89296d9d6cc03b510b8bce27f188bb5992fa4caf45254d13844"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDNF5zBQ.woff2",
+    "file": "assets/5fdbdb0bfc65d0de6094aae930ab6bf43be728aaca78261d2a4f78402e5cbdfa.woff2",
+    "bytes": 76564,
+    "sha256": "5fdbdb0bfc65d0de6094aae930ab6bf43be728aaca78261d2a4f78402e5cbdfa"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDallzAA.ttf",
+    "file": "assets/ab5bd3334b41eede1abfdab38d7045c04d8895cd5bb125f343ced16259c6b310.ttf",
+    "bytes": 205976,
+    "sha256": "ab5bd3334b41eede1abfdab38d7045c04d8895cd5bb125f343ced16259c6b310"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDallzAw.woff",
+    "file": "assets/77ea2367d18c8104da46381b348b5cf6c27ac13f80cffeb5c15cb3e662437957.woff",
+    "bytes": 98600,
+    "sha256": "77ea2367d18c8104da46381b348b5cf6c27ac13f80cffeb5c15cb3e662437957"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDallzBQ.woff2",
+    "file": "assets/494abdfbf14865ecdc1a0ddd7cda1e4a0585022e7bb4b7190e8759f1a8ce41a7.woff2",
+    "bytes": 76916,
+    "sha256": "494abdfbf14865ecdc1a0ddd7cda1e4a0585022e7bb4b7190e8759f1a8ce41a7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDtFlzAA.ttf",
+    "file": "assets/bd9937de719dc94e23f75fc503f9b342a9bfafb1689f57345259445826e405b6.ttf",
+    "bytes": 205864,
+    "sha256": "bd9937de719dc94e23f75fc503f9b342a9bfafb1689f57345259445826e405b6"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDtFlzAw.woff",
+    "file": "assets/d8c1f29ed196765a0576a07c7860cecab521506959f83fef13a31279f3946619.woff",
+    "bytes": 99168,
+    "sha256": "d8c1f29ed196765a0576a07c7860cecab521506959f83fef13a31279f3946619"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSDtFlzBQ.woff2",
+    "file": "assets/44cf9390f8962422b9b5d07623c6d1856d6cb01a7baec430c317fe8da6dad067.woff2",
+    "bytes": 76888,
+    "sha256": "44cf9390f8962422b9b5d07623c6d1856d6cb01a7baec430c317fe8da6dad067"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4C6ovo.woff",
+    "file": "assets/82830a0328d6dc3099c07a4431d5328a68b369791826c1bd86f60b8e21de324f.woff",
+    "bytes": 46240,
+    "sha256": "82830a0328d6dc3099c07a4431d5328a68b369791826c1bd86f60b8e21de324f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4C6ovr.ttf",
+    "file": "assets/fa367f0614d7981a9933b2dffbb0504279916e50ee4e2f91941d89b8b9da707e.ttf",
+    "bytes": 103044,
+    "sha256": "fa367f0614d7981a9933b2dffbb0504279916e50ee4e2f91941d89b8b9da707e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4C6ovu.woff2",
+    "file": "assets/b2f34ddfa7c4a734476c033d634be24f9644f58eec4c71b61b975f4eb0929691.woff2",
+    "bytes": 34728,
+    "sha256": "b2f34ddfa7c4a734476c033d634be24f9644f58eec4c71b61b975f4eb0929691"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7Yvo.woff",
+    "file": "assets/908a18f77ef6e096b7e7ea7ce94c3c1775ae6a6aa3f234121c30a28ef7ad74d7.woff",
+    "bytes": 45352,
+    "sha256": "908a18f77ef6e096b7e7ea7ce94c3c1775ae6a6aa3f234121c30a28ef7ad74d7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7Yvr.ttf",
+    "file": "assets/49d5fc23172be07357a4d8c8a898298f78de9176f69d0f6492beb137f8740c6d.ttf",
+    "bytes": 103324,
+    "sha256": "49d5fc23172be07357a4d8c8a898298f78de9176f69d0f6492beb137f8740c6d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7Yvu.woff2",
+    "file": "assets/45dc01b06b3342198d586f91449f41245d060ec1354cb3c218a03de014866012.woff2",
+    "bytes": 34180,
+    "sha256": "45dc01b06b3342198d586f91449f41245d060ec1354cb3c218a03de014866012"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527Ivo.woff",
+    "file": "assets/ac454bcd25d0bb96a8ebe979881d4d104405df42ecdb77b294b225d281a00c28.woff",
+    "bytes": 46216,
+    "sha256": "ac454bcd25d0bb96a8ebe979881d4d104405df42ecdb77b294b225d281a00c28"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527Ivr.ttf",
+    "file": "assets/c6ee08345b19b2d183a4863aadc62c451181fe28327bb910132cb2a108d47ada.ttf",
+    "bytes": 102424,
+    "sha256": "c6ee08345b19b2d183a4863aadc62c451181fe28327bb910132cb2a108d47ada"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527Ivu.woff2",
+    "file": "assets/dc143e9d6b36189b8818c2742e42615983a6858ee75e6e6327c9934e82d8bea2.woff2",
+    "bytes": 34948,
+    "sha256": "dc143e9d6b36189b8818c2742e42615983a6858ee75e6e6327c9934e82d8bea2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a64vo.woff",
+    "file": "assets/6457f863aee2b098b90833b6e1aca2a06e3e903549bc8a1e7e9eb897c079a47d.woff",
+    "bytes": 46096,
+    "sha256": "6457f863aee2b098b90833b6e1aca2a06e3e903549bc8a1e7e9eb897c079a47d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a64vr.ttf",
+    "file": "assets/812c900e302d1d751dd0d8a4a3183fc8a87ae547d3a136cd8e359ed5e9ed818e.ttf",
+    "bytes": 102100,
+    "sha256": "812c900e302d1d751dd0d8a4a3183fc8a87ae547d3a136cd8e359ed5e9ed818e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a64vu.woff2",
+    "file": "assets/318d2ea692640a337a39600bfada1b27da67d1dca19eb19c2501f1861c310270.woff2",
+    "bytes": 34592,
+    "sha256": "318d2ea692640a337a39600bfada1b27da67d1dca19eb19c2501f1861c310270"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5m6Yvo.woff",
+    "file": "assets/512dbe635c35489a9e5445ecacfbada20209330de3d5e9c4b11fa3eac5ea43a7.woff",
+    "bytes": 47132,
+    "sha256": "512dbe635c35489a9e5445ecacfbada20209330de3d5e9c4b11fa3eac5ea43a7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5m6Yvr.ttf",
+    "file": "assets/30cca4214aa9ad6dd8f2710f8dbee7ac9937bec4aabe6417c7e0b75b3ea786e1.ttf",
+    "bytes": 105016,
+    "sha256": "30cca4214aa9ad6dd8f2710f8dbee7ac9937bec4aabe6417c7e0b75b3ea786e1"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5m6Yvu.woff2",
+    "file": "assets/3597baacad8d3ff7c71ed8a797f6c1322d8ad378f8d97cfb2eb7b924ab627c90.woff2",
+    "bytes": 35504,
+    "sha256": "3597baacad8d3ff7c71ed8a797f6c1322d8ad378f8d97cfb2eb7b924ab627c90"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8hN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8M_LgA.woff2",
+    "file": "assets/9181cc5f21036bbc9a57a40c577fefd47c036bc645aeeb71a99f3eabfbef43c7.woff2",
+    "bytes": 36932,
+    "sha256": "9181cc5f21036bbc9a57a40c577fefd47c036bc645aeeb71a99f3eabfbef43c7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8hN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8M_LhQ.ttf",
+    "file": "assets/5565fb2329fe8ab8b6a2d03dd419c357bd83d47445cec20d91674d6dc0944506.ttf",
+    "bytes": 109860,
+    "sha256": "5565fb2329fe8ab8b6a2d03dd419c357bd83d47445cec20d91674d6dc0944506"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8hN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8M_Lhg.woff",
+    "file": "assets/2e57abb8add937efb35da428bccc9e0212f1142f43c09c2715bce26cb2ee4d8d.woff",
+    "bytes": 49420,
+    "sha256": "2e57abb8add937efb35da428bccc9e0212f1142f43c09c2715bce26cb2ee4d8d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8AfppYA.woff",
+    "file": "assets/7ee9b47a715b8d678c285d8d81b79c95be42c0bcd5b71e0c9ada8aa54d048a57.woff",
+    "bytes": 49284,
+    "sha256": "7ee9b47a715b8d678c285d8d81b79c95be42c0bcd5b71e0c9ada8aa54d048a57"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8AfppYM.ttf",
+    "file": "assets/083d840258bed8f2d337371e63d346ff5b1b84bcda93cfa4f8d1371f4c44f145.ttf",
+    "bytes": 107640,
+    "sha256": "083d840258bed8f2d337371e63d346ff5b1b84bcda93cfa4f8d1371f4c44f145"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8AfppYY.woff2",
+    "file": "assets/a326536477d4b3e25493dbfacfbbdc428470008f97acf622739560c86253d201.woff2",
+    "bytes": 36488,
+    "sha256": "a326536477d4b3e25493dbfacfbbdc428470008f97acf622739560c86253d201"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8BfupYA.woff",
+    "file": "assets/fe907e77c5323b9ab44c4e6748bea1981b5775d95700fa862ccfb3bc965a0e6f.woff",
+    "bytes": 48116,
+    "sha256": "fe907e77c5323b9ab44c4e6748bea1981b5775d95700fa862ccfb3bc965a0e6f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8BfupYM.ttf",
+    "file": "assets/d06531412ceae33d495da29cd652ad4e84e96543ad10de3b9e47e45ddcdc3240.ttf",
+    "bytes": 107828,
+    "sha256": "d06531412ceae33d495da29cd652ad4e84e96543ad10de3b9e47e45ddcdc3240"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8BfupYY.woff2",
+    "file": "assets/a1ee0b39d964249e88492a035a99d8101f88bc1641df7e17786c2932c1bf7e91.woff2",
+    "bytes": 36180,
+    "sha256": "a1ee0b39d964249e88492a035a99d8101f88bc1641df7e17786c2932c1bf7e91"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8F_opYA.woff",
+    "file": "assets/a920ace2cd5fd0995c6bfc48063c0fccec5ba5b550ed986d6d92acbdc4971e9e.woff",
+    "bytes": 49916,
+    "sha256": "a920ace2cd5fd0995c6bfc48063c0fccec5ba5b550ed986d6d92acbdc4971e9e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8F_opYM.ttf",
+    "file": "assets/bd07a47eced2050e9d42956650ba149b2ec17ffca561b39f7de26cc9e683fb37.ttf",
+    "bytes": 106400,
+    "sha256": "bd07a47eced2050e9d42956650ba149b2ec17ffca561b39f7de26cc9e683fb37"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8F_opYY.woff2",
+    "file": "assets/faf453c63503d0224948b33bd75740e39c3d41ec819c963eb315f73f77d1cb1d.woff2",
+    "bytes": 37368,
+    "sha256": "faf453c63503d0224948b33bd75740e39c3d41ec819c963eb315f73f77d1cb1d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8GPqpYA.woff",
+    "file": "assets/5d93fd71c0427912b5b7e0866ebd55f19639ae7fdad14ba1fcbd7921b3d30171.woff",
+    "bytes": 50188,
+    "sha256": "5d93fd71c0427912b5b7e0866ebd55f19639ae7fdad14ba1fcbd7921b3d30171"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8GPqpYM.ttf",
+    "file": "assets/f3b35d8c0a3d63dbb04b4439071aa26f115266c8d22672162f8044a4ae29fcb7.ttf",
+    "bytes": 108972,
+    "sha256": "f3b35d8c0a3d63dbb04b4439071aa26f115266c8d22672162f8044a4ae29fcb7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8GPqpYY.woff2",
+    "file": "assets/a1f43b7c141f0c653af357e24ae2675a53b97aceafc268012cfb7fb5b6f7f56a.woff2",
+    "bytes": 37380,
+    "sha256": "a1f43b7c141f0c653af357e24ae2675a53b97aceafc268012cfb7fb5b6f7f56a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8HPvpYA.woff",
+    "file": "assets/7c64f94497c506b556562fe1f2778ff6eecc2eac6dc34487b17c128e3932c6ae.woff",
+    "bytes": 49808,
+    "sha256": "7c64f94497c506b556562fe1f2778ff6eecc2eac6dc34487b17c128e3932c6ae"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8HPvpYM.ttf",
+    "file": "assets/fc70a15cc00a0df23cac84ca43c208736038667351566eae99f31c80a468678a.ttf",
+    "bytes": 106728,
+    "sha256": "fc70a15cc00a0df23cac84ca43c208736038667351566eae99f31c80a468678a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8HPvpYY.woff2",
+    "file": "assets/77483f1d79e8548b41613b51d0f05f3d45194f71a8b4d6f496e29ff7c2e78514.woff2",
+    "bytes": 37312,
+    "sha256": "77483f1d79e8548b41613b51d0f05f3d45194f71a8b4d6f496e29ff7c2e78514"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8lN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHbar.woff2",
+    "file": "assets/0d4ba11c4defc46f140aad137090b48bfb9c038dcdba2f149a7286eb34b0b3bf.woff2",
+    "bytes": 34140,
+    "sha256": "0d4ba11c4defc46f140aad137090b48bfb9c038dcdba2f149a7286eb34b0b3bf"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8lN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHbat.woff",
+    "file": "assets/3d3eac3864d64ff4dbc7d68492e9fbb1bec3d6f92271b67038eec6175412f698.woff",
+    "bytes": 45416,
+    "sha256": "3d3eac3864d64ff4dbc7d68492e9fbb1bec3d6f92271b67038eec6175412f698"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8lN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHbau.ttf",
+    "file": "assets/0a2f7faf56d266b5270dfc76e709cd9d2642a353e565204515542ebe8c04625a.ttf",
+    "bytes": 102308,
+    "sha256": "0a2f7faf56d266b5270dfc76e709cd9d2642a353e565204515542ebe8c04625a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY7KyK4.woff2",
+    "file": "assets/d23108aa5b435f752801503f26a69e5af586094f236999d29c86645ece133dbb.woff2",
+    "bytes": 34220,
+    "sha256": "d23108aa5b435f752801503f26a69e5af586094f236999d29c86645ece133dbb"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY7KyKg.woff",
+    "file": "assets/e42fd8a39a10efa01fe9a7f3f41b724804420276a7b680fadc0bbebcc461aef8.woff",
+    "bytes": 45764,
+    "sha256": "e42fd8a39a10efa01fe9a7f3f41b724804420276a7b680fadc0bbebcc461aef8"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY7KyKs.ttf",
+    "file": "assets/46782ff8b46e45fcb32419824abe001f170f4763f9a47cbd98c7f99ddd92e79e.ttf",
+    "bytes": 105964,
+    "sha256": "46782ff8b46e45fcb32419824abe001f170f4763f9a47cbd98c7f99ddd92e79e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYasyK4.woff2",
+    "file": "assets/08d0654028944b422f1344e23bbb6df6da30ba69204b3c70a36f2b738f44de40.woff2",
+    "bytes": 36384,
+    "sha256": "08d0654028944b422f1344e23bbb6df6da30ba69204b3c70a36f2b738f44de40"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYasyKg.woff",
+    "file": "assets/023d00589ae429e0727f2367e6d78d05dacc919e362b3b19c9381b8ff8890934.woff",
+    "bytes": 48600,
+    "sha256": "023d00589ae429e0727f2367e6d78d05dacc919e362b3b19c9381b8ff8890934"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v14/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYasyKs.ttf",
+    "file": "assets/0583a5318494908c77675f487fbd47c7b20c680d6b88f0ba509173e8f6f8b3a4.ttf",
+    "bytes": 107852,
+    "sha256": "0583a5318494908c77675f487fbd47c7b20c680d6b88f0ba509173e8f6f8b3a4"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4C6ovo.woff",
+    "file": "assets/82830a0328d6dc3099c07a4431d5328a68b369791826c1bd86f60b8e21de324f.woff",
+    "bytes": 46240,
+    "sha256": "82830a0328d6dc3099c07a4431d5328a68b369791826c1bd86f60b8e21de324f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4C6ovr.ttf",
+    "file": "assets/fa367f0614d7981a9933b2dffbb0504279916e50ee4e2f91941d89b8b9da707e.ttf",
+    "bytes": 103044,
+    "sha256": "fa367f0614d7981a9933b2dffbb0504279916e50ee4e2f91941d89b8b9da707e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4C6ovu.woff2",
+    "file": "assets/b2f34ddfa7c4a734476c033d634be24f9644f58eec4c71b61b975f4eb0929691.woff2",
+    "bytes": 34728,
+    "sha256": "b2f34ddfa7c4a734476c033d634be24f9644f58eec4c71b61b975f4eb0929691"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7Yvo.woff",
+    "file": "assets/908a18f77ef6e096b7e7ea7ce94c3c1775ae6a6aa3f234121c30a28ef7ad74d7.woff",
+    "bytes": 45352,
+    "sha256": "908a18f77ef6e096b7e7ea7ce94c3c1775ae6a6aa3f234121c30a28ef7ad74d7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7Yvr.ttf",
+    "file": "assets/49d5fc23172be07357a4d8c8a898298f78de9176f69d0f6492beb137f8740c6d.ttf",
+    "bytes": 103324,
+    "sha256": "49d5fc23172be07357a4d8c8a898298f78de9176f69d0f6492beb137f8740c6d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY4S7Yvu.woff2",
+    "file": "assets/45dc01b06b3342198d586f91449f41245d060ec1354cb3c218a03de014866012.woff2",
+    "bytes": 34180,
+    "sha256": "45dc01b06b3342198d586f91449f41245d060ec1354cb3c218a03de014866012"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527Ivo.woff",
+    "file": "assets/ac454bcd25d0bb96a8ebe979881d4d104405df42ecdb77b294b225d281a00c28.woff",
+    "bytes": 46216,
+    "sha256": "ac454bcd25d0bb96a8ebe979881d4d104405df42ecdb77b294b225d281a00c28"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527Ivr.ttf",
+    "file": "assets/c6ee08345b19b2d183a4863aadc62c451181fe28327bb910132cb2a108d47ada.ttf",
+    "bytes": 102424,
+    "sha256": "c6ee08345b19b2d183a4863aadc62c451181fe28327bb910132cb2a108d47ada"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY527Ivu.woff2",
+    "file": "assets/dc143e9d6b36189b8818c2742e42615983a6858ee75e6e6327c9934e82d8bea2.woff2",
+    "bytes": 34948,
+    "sha256": "dc143e9d6b36189b8818c2742e42615983a6858ee75e6e6327c9934e82d8bea2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a64vo.woff",
+    "file": "assets/6457f863aee2b098b90833b6e1aca2a06e3e903549bc8a1e7e9eb897c079a47d.woff",
+    "bytes": 46096,
+    "sha256": "6457f863aee2b098b90833b6e1aca2a06e3e903549bc8a1e7e9eb897c079a47d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a64vr.ttf",
+    "file": "assets/812c900e302d1d751dd0d8a4a3183fc8a87ae547d3a136cd8e359ed5e9ed818e.ttf",
+    "bytes": 102100,
+    "sha256": "812c900e302d1d751dd0d8a4a3183fc8a87ae547d3a136cd8e359ed5e9ed818e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5a64vu.woff2",
+    "file": "assets/318d2ea692640a337a39600bfada1b27da67d1dca19eb19c2501f1861c310270.woff2",
+    "bytes": 34592,
+    "sha256": "318d2ea692640a337a39600bfada1b27da67d1dca19eb19c2501f1861c310270"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5m6Yvo.woff",
+    "file": "assets/512dbe635c35489a9e5445ecacfbada20209330de3d5e9c4b11fa3eac5ea43a7.woff",
+    "bytes": 47132,
+    "sha256": "512dbe635c35489a9e5445ecacfbada20209330de3d5e9c4b11fa3eac5ea43a7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5m6Yvr.ttf",
+    "file": "assets/30cca4214aa9ad6dd8f2710f8dbee7ac9937bec4aabe6417c7e0b75b3ea786e1.ttf",
+    "bytes": 105016,
+    "sha256": "30cca4214aa9ad6dd8f2710f8dbee7ac9937bec4aabe6417c7e0b75b3ea786e1"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8gN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY5m6Yvu.woff2",
+    "file": "assets/3597baacad8d3ff7c71ed8a797f6c1322d8ad378f8d97cfb2eb7b924ab627c90.woff2",
+    "bytes": 35504,
+    "sha256": "3597baacad8d3ff7c71ed8a797f6c1322d8ad378f8d97cfb2eb7b924ab627c90"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8hN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8M_LgA.woff2",
+    "file": "assets/9181cc5f21036bbc9a57a40c577fefd47c036bc645aeeb71a99f3eabfbef43c7.woff2",
+    "bytes": 36932,
+    "sha256": "9181cc5f21036bbc9a57a40c577fefd47c036bc645aeeb71a99f3eabfbef43c7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8hN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8M_LhQ.ttf",
+    "file": "assets/5565fb2329fe8ab8b6a2d03dd419c357bd83d47445cec20d91674d6dc0944506.ttf",
+    "bytes": 109860,
+    "sha256": "5565fb2329fe8ab8b6a2d03dd419c357bd83d47445cec20d91674d6dc0944506"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8hN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8M_Lhg.woff",
+    "file": "assets/2e57abb8add937efb35da428bccc9e0212f1142f43c09c2715bce26cb2ee4d8d.woff",
+    "bytes": 49420,
+    "sha256": "2e57abb8add937efb35da428bccc9e0212f1142f43c09c2715bce26cb2ee4d8d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8AfppYA.woff",
+    "file": "assets/7ee9b47a715b8d678c285d8d81b79c95be42c0bcd5b71e0c9ada8aa54d048a57.woff",
+    "bytes": 49284,
+    "sha256": "7ee9b47a715b8d678c285d8d81b79c95be42c0bcd5b71e0c9ada8aa54d048a57"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8AfppYM.ttf",
+    "file": "assets/083d840258bed8f2d337371e63d346ff5b1b84bcda93cfa4f8d1371f4c44f145.ttf",
+    "bytes": 107640,
+    "sha256": "083d840258bed8f2d337371e63d346ff5b1b84bcda93cfa4f8d1371f4c44f145"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8AfppYY.woff2",
+    "file": "assets/a326536477d4b3e25493dbfacfbbdc428470008f97acf622739560c86253d201.woff2",
+    "bytes": 36488,
+    "sha256": "a326536477d4b3e25493dbfacfbbdc428470008f97acf622739560c86253d201"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8BfupYA.woff",
+    "file": "assets/fe907e77c5323b9ab44c4e6748bea1981b5775d95700fa862ccfb3bc965a0e6f.woff",
+    "bytes": 48116,
+    "sha256": "fe907e77c5323b9ab44c4e6748bea1981b5775d95700fa862ccfb3bc965a0e6f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8BfupYM.ttf",
+    "file": "assets/d06531412ceae33d495da29cd652ad4e84e96543ad10de3b9e47e45ddcdc3240.ttf",
+    "bytes": 107828,
+    "sha256": "d06531412ceae33d495da29cd652ad4e84e96543ad10de3b9e47e45ddcdc3240"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8BfupYY.woff2",
+    "file": "assets/a1ee0b39d964249e88492a035a99d8101f88bc1641df7e17786c2932c1bf7e91.woff2",
+    "bytes": 36180,
+    "sha256": "a1ee0b39d964249e88492a035a99d8101f88bc1641df7e17786c2932c1bf7e91"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8F_opYA.woff",
+    "file": "assets/a920ace2cd5fd0995c6bfc48063c0fccec5ba5b550ed986d6d92acbdc4971e9e.woff",
+    "bytes": 49916,
+    "sha256": "a920ace2cd5fd0995c6bfc48063c0fccec5ba5b550ed986d6d92acbdc4971e9e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8F_opYM.ttf",
+    "file": "assets/bd07a47eced2050e9d42956650ba149b2ec17ffca561b39f7de26cc9e683fb37.ttf",
+    "bytes": 106400,
+    "sha256": "bd07a47eced2050e9d42956650ba149b2ec17ffca561b39f7de26cc9e683fb37"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8F_opYY.woff2",
+    "file": "assets/faf453c63503d0224948b33bd75740e39c3d41ec819c963eb315f73f77d1cb1d.woff2",
+    "bytes": 37368,
+    "sha256": "faf453c63503d0224948b33bd75740e39c3d41ec819c963eb315f73f77d1cb1d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8GPqpYA.woff",
+    "file": "assets/5d93fd71c0427912b5b7e0866ebd55f19639ae7fdad14ba1fcbd7921b3d30171.woff",
+    "bytes": 50188,
+    "sha256": "5d93fd71c0427912b5b7e0866ebd55f19639ae7fdad14ba1fcbd7921b3d30171"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8GPqpYM.ttf",
+    "file": "assets/f3b35d8c0a3d63dbb04b4439071aa26f115266c8d22672162f8044a4ae29fcb7.ttf",
+    "bytes": 108972,
+    "sha256": "f3b35d8c0a3d63dbb04b4439071aa26f115266c8d22672162f8044a4ae29fcb7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8GPqpYY.woff2",
+    "file": "assets/a1f43b7c141f0c653af357e24ae2675a53b97aceafc268012cfb7fb5b6f7f56a.woff2",
+    "bytes": 37380,
+    "sha256": "a1f43b7c141f0c653af357e24ae2675a53b97aceafc268012cfb7fb5b6f7f56a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8HPvpYA.woff",
+    "file": "assets/7c64f94497c506b556562fe1f2778ff6eecc2eac6dc34487b17c128e3932c6ae.woff",
+    "bytes": 49808,
+    "sha256": "7c64f94497c506b556562fe1f2778ff6eecc2eac6dc34487b17c128e3932c6ae"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8HPvpYM.ttf",
+    "file": "assets/fc70a15cc00a0df23cac84ca43c208736038667351566eae99f31c80a468678a.ttf",
+    "bytes": 106728,
+    "sha256": "fc70a15cc00a0df23cac84ca43c208736038667351566eae99f31c80a468678a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8iN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYas8HPvpYY.woff2",
+    "file": "assets/77483f1d79e8548b41613b51d0f05f3d45194f71a8b4d6f496e29ff7c2e78514.woff2",
+    "bytes": 37312,
+    "sha256": "77483f1d79e8548b41613b51d0f05f3d45194f71a8b4d6f496e29ff7c2e78514"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8lN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHbar.woff2",
+    "file": "assets/0d4ba11c4defc46f140aad137090b48bfb9c038dcdba2f149a7286eb34b0b3bf.woff2",
+    "bytes": 34140,
+    "sha256": "0d4ba11c4defc46f140aad137090b48bfb9c038dcdba2f149a7286eb34b0b3bf"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8lN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHbat.woff",
+    "file": "assets/3d3eac3864d64ff4dbc7d68492e9fbb1bec3d6f92271b67038eec6175412f698.woff",
+    "bytes": 45416,
+    "sha256": "3d3eac3864d64ff4dbc7d68492e9fbb1bec3d6f92271b67038eec6175412f698"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8lN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHbau.ttf",
+    "file": "assets/0a2f7faf56d266b5270dfc76e709cd9d2642a353e565204515542ebe8c04625a.ttf",
+    "bytes": 102308,
+    "sha256": "0a2f7faf56d266b5270dfc76e709cd9d2642a353e565204515542ebe8c04625a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY7KyK4.woff2",
+    "file": "assets/d23108aa5b435f752801503f26a69e5af586094f236999d29c86645ece133dbb.woff2",
+    "bytes": 34220,
+    "sha256": "d23108aa5b435f752801503f26a69e5af586094f236999d29c86645ece133dbb"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY7KyKg.woff",
+    "file": "assets/e42fd8a39a10efa01fe9a7f3f41b724804420276a7b680fadc0bbebcc461aef8.woff",
+    "bytes": 45764,
+    "sha256": "e42fd8a39a10efa01fe9a7f3f41b724804420276a7b680fadc0bbebcc461aef8"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHY7KyKs.ttf",
+    "file": "assets/46782ff8b46e45fcb32419824abe001f170f4763f9a47cbd98c7f99ddd92e79e.ttf",
+    "bytes": 105964,
+    "sha256": "46782ff8b46e45fcb32419824abe001f170f4763f9a47cbd98c7f99ddd92e79e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYasyK4.woff2",
+    "file": "assets/08d0654028944b422f1344e23bbb6df6da30ba69204b3c70a36f2b738f44de40.woff2",
+    "bytes": 36384,
+    "sha256": "08d0654028944b422f1344e23bbb6df6da30ba69204b3c70a36f2b738f44de40"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYasyKg.woff",
+    "file": "assets/023d00589ae429e0727f2367e6d78d05dacc919e362b3b19c9381b8ff8890934.woff",
+    "bytes": 48600,
+    "sha256": "023d00589ae429e0727f2367e6d78d05dacc919e362b3b19c9381b8ff8890934"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/ibmplexsanscondensed/v15/Gg8nN4UfRSqiPg7Jn2ZI12V4DCEwkj1E4LVeHYasyKs.ttf",
+    "file": "assets/0583a5318494908c77675f487fbd47c7b20c680d6b88f0ba509173e8f6f8b3a4.ttf",
+    "bytes": 107852,
+    "sha256": "0583a5318494908c77675f487fbd47c7b20c680d6b88f0ba509173e8f6f8b3a4"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjaVI.woff2",
+    "file": "assets/a7858a5b0dab284b92645bff4e2f1d7690c0a22ee3db8c7a6f95f38d36617200.woff2",
+    "bytes": 57016,
+    "sha256": "a7858a5b0dab284b92645bff4e2f1d7690c0a22ee3db8c7a6f95f38d36617200"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjaVQ.woff",
+    "file": "assets/baf748b949527ad87e49b2bede8823d6813e88586e267144d56d4a3e0f40c879.woff",
+    "bytes": 72128,
+    "sha256": "baf748b949527ad87e49b2bede8823d6813e88586e267144d56d4a3e0f40c879"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjaVc.ttf",
+    "file": "assets/6d3a6a6bdee6062ad8efefa4853521baa588f68ca1f0fee5795888ef7c575b53.ttf",
+    "bytes": 127720,
+    "sha256": "6d3a6a6bdee6062ad8efefa4853521baa588f68ca1f0fee5795888ef7c575b53"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkaVI.woff2",
+    "file": "assets/d9863c6c02b7bb61d4c4da2ed11af7cf6453b1081031968b9ecb54d3719657e4.woff2",
+    "bytes": 59244,
+    "sha256": "d9863c6c02b7bb61d4c4da2ed11af7cf6453b1081031968b9ecb54d3719657e4"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkaVQ.woff",
+    "file": "assets/e22dabb42bc254459cf68e76c6695e913c99a85bc482dbabac7ebe215b622ffa.woff",
+    "bytes": 74676,
+    "sha256": "e22dabb42bc254459cf68e76c6695e913c99a85bc482dbabac7ebe215b622ffa"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkaVc.ttf",
+    "file": "assets/079f4471efc27394a4cf9e97be820a1f5c8b96dfd7ba03f70546b9b45e6677d2.ttf",
+    "bytes": 127700,
+    "sha256": "079f4471efc27394a4cf9e97be820a1f5c8b96dfd7ba03f70546b9b45e6677d2"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVI.woff2",
+    "file": "assets/e4dc9aa04d9819fc4345ac9544831278f3ffd8ff4af8401199a8c8d7412cc353.woff2",
+    "bytes": 59328,
+    "sha256": "e4dc9aa04d9819fc4345ac9544831278f3ffd8ff4af8401199a8c8d7412cc353"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVQ.woff",
+    "file": "assets/35c44b06bc0d40f0fec420f20982706b6f1177106ddc2752a3e9627c43f33603.woff",
+    "bytes": 74544,
+    "sha256": "35c44b06bc0d40f0fec420f20982706b6f1177106ddc2752a3e9627c43f33603"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVc.ttf",
+    "file": "assets/0debf58f471420a7c73964c44dc30e9cf055aa3c624d8cc266d324bbad4d0650.ttf",
+    "bytes": 127392,
+    "sha256": "0debf58f471420a7c73964c44dc30e9cf055aa3c624d8cc266d324bbad4d0650"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk_RkaVI.woff2",
+    "file": "assets/c8b6452861c6fd64e6768b3c9279f24ec0d8f7739733a6e9762cc85870926e31.woff2",
+    "bytes": 59660,
+    "sha256": "c8b6452861c6fd64e6768b3c9279f24ec0d8f7739733a6e9762cc85870926e31"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk_RkaVQ.woff",
+    "file": "assets/49691ba8b5ae11ee467c0043677af868cdd06126e2dc5f06197016dccebf5311.woff",
+    "bytes": 74900,
+    "sha256": "49691ba8b5ae11ee467c0043677af868cdd06126e2dc5f06197016dccebf5311"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk_RkaVc.ttf",
+    "file": "assets/b88c9042fcf6d87ab8e4c4fa15ca30d3d719ae2cc74604158e41f1f987efae33.ttf",
+    "bytes": 127580,
+    "sha256": "b88c9042fcf6d87ab8e4c4fa15ca30d3d719ae2cc74604158e41f1f987efae33"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjaVI.woff2",
+    "file": "assets/94e8ca0e6eee74ff87df4271ff3a804414f0b44d5377f4eccd48d68f17cef36c.woff2",
+    "bytes": 59372,
+    "sha256": "94e8ca0e6eee74ff87df4271ff3a804414f0b44d5377f4eccd48d68f17cef36c"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjaVQ.woff",
+    "file": "assets/ca0534c3e7830cbb696f9cbb1b17bc634a564bd37d486b55ea3d1f06f8138067.woff",
+    "bytes": 74620,
+    "sha256": "ca0534c3e7830cbb696f9cbb1b17bc634a564bd37d486b55ea3d1f06f8138067"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjaVc.ttf",
+    "file": "assets/06d8d94edec868997c3ccb685cbe13be935abc1ce6ce50ab71927d47fd87d4b4.ttf",
+    "bytes": 127548,
+    "sha256": "06d8d94edec868997c3ccb685cbe13be935abc1ce6ce50ab71927d47fd87d4b4"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjaVI.woff2",
+    "file": "assets/ab6514c3f0ca678239df01466c3aa34e38f006e3cda016a408cfff09cc71c507.woff2",
+    "bytes": 56748,
+    "sha256": "ab6514c3f0ca678239df01466c3aa34e38f006e3cda016a408cfff09cc71c507"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjaVQ.woff",
+    "file": "assets/c3aaba39e6777b7d80093c23b2eada8e99d135957f55525e12ec2ec79cc7f0d3.woff",
+    "bytes": 71640,
+    "sha256": "c3aaba39e6777b7d80093c23b2eada8e99d135957f55525e12ec2ec79cc7f0d3"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjaVc.ttf",
+    "file": "assets/93c370da032ab28f69e0232a3c6f25aa7c2919e884a45f225a6228ccda448fa1.ttf",
+    "bytes": 127156,
+    "sha256": "93c370da032ab28f69e0232a3c6f25aa7c2919e884a45f225a6228ccda448fa1"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4i.woff2",
+    "file": "assets/73eaa9830823855f156cd4e0b27e7096f7e623ba026bb5366640fb0540cdd081.woff2",
+    "bytes": 54424,
+    "sha256": "73eaa9830823855f156cd4e0b27e7096f7e623ba026bb5366640fb0540cdd081"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4k.woff",
+    "file": "assets/82740573ea9976dc7b89d10f05843a5f31a91a63998298248a5373eb757253f9.woff",
+    "bytes": 68664,
+    "sha256": "82740573ea9976dc7b89d10f05843a5f31a91a63998298248a5373eb757253f9"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf",
+    "file": "assets/da27a0eae69aed206938fe96efb314c945b93ae78132f3523efeabc0fc0d16e3.ttf",
+    "bytes": 122132,
+    "sha256": "da27a0eae69aed206938fe96efb314c945b93ae78132f3523efeabc0fc0d16e3"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4i.woff2",
+    "file": "assets/32028782d9f727a340735d527ab309e35a1329627bd0f4513e7ed4e451a88359.woff2",
+    "bytes": 56200,
+    "sha256": "32028782d9f727a340735d527ab309e35a1329627bd0f4513e7ed4e451a88359"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4k.woff",
+    "file": "assets/3c58fe9178ffb1ab0a332f79b9a5f066d6fb63e5c112daa73ff754fdc500db7d.woff",
+    "bytes": 70652,
+    "sha256": "3c58fe9178ffb1ab0a332f79b9a5f066d6fb63e5c112daa73ff754fdc500db7d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4n.ttf",
+    "file": "assets/a3a4631c11a58eb62e4780d85ea238c10923a87fa9f78a4d8bd5a72deb7ee06e.ttf",
+    "bytes": 122060,
+    "sha256": "a3a4631c11a58eb62e4780d85ea238c10923a87fa9f78a4d8bd5a72deb7ee06e"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4i.woff2",
+    "file": "assets/7a69da7acf627d7455f9fd7deef5daca584294ec91888e3bd3d79c21b1b76ea9.woff2",
+    "bytes": 54632,
+    "sha256": "7a69da7acf627d7455f9fd7deef5daca584294ec91888e3bd3d79c21b1b76ea9"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4k.woff",
+    "file": "assets/85d27be8de90d99003e380d31969b521550d69806d618b848bf2eb81b165dfbd.woff",
+    "bytes": 69392,
+    "sha256": "85d27be8de90d99003e380d31969b521550d69806d618b848bf2eb81b165dfbd"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4n.ttf",
+    "file": "assets/be7a3d8acc8dad65e45d4353d0e9bf720f64d0ca9db540326526755e9f9c09c9.ttf",
+    "bytes": 122536,
+    "sha256": "be7a3d8acc8dad65e45d4353d0e9bf720f64d0ca9db540326526755e9f9c09c9"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4i.woff2",
+    "file": "assets/5b04cf898e0b54a329a314b9a1b3542d580a57ec2a9bf9904472319f32a0a752.woff2",
+    "bytes": 56064,
+    "sha256": "5b04cf898e0b54a329a314b9a1b3542d580a57ec2a9bf9904472319f32a0a752"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4k.woff",
+    "file": "assets/7df752c1126e8d2e638651edb98315cca7f46a67b47e2b3ac4a0f90dc3a48ccf.woff",
+    "bytes": 70524,
+    "sha256": "7df752c1126e8d2e638651edb98315cca7f46a67b47e2b3ac4a0f90dc3a48ccf"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4n.ttf",
+    "file": "assets/5300b5b5a0ec3e0110df3c3e923c28dbbcf2f1341be75e812179726b24b2653f.ttf",
+    "bytes": 122104,
+    "sha256": "5300b5b5a0ec3e0110df3c3e923c28dbbcf2f1341be75e812179726b24b2653f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4i.woff2",
+    "file": "assets/616b98706b02b2744e0f51dfbe070c56bfc6e73e0963b0200e9908f856a6e3de.woff2",
+    "bytes": 56272,
+    "sha256": "616b98706b02b2744e0f51dfbe070c56bfc6e73e0963b0200e9908f856a6e3de"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4k.woff",
+    "file": "assets/7cb1e20ed3d2041a6878f9ec48062d88dd5e9b6f2d8264cff6708610a5c77fa3.woff",
+    "bytes": 70792,
+    "sha256": "7cb1e20ed3d2041a6878f9ec48062d88dd5e9b6f2d8264cff6708610a5c77fa3"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf",
+    "file": "assets/f2198095545f17425103f8ec489403081e3b0225bd1abc90574406e88b766c5a.ttf",
+    "bytes": 122116,
+    "sha256": "f2198095545f17425103f8ec489403081e3b0225bd1abc90574406e88b766c5a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjr0C4i.woff2",
+    "file": "assets/9b276f8337ddcdb062597241fd1ff599b123e4142f9092ed5b8b0d85d84a4222.woff2",
+    "bytes": 56488,
+    "sha256": "9b276f8337ddcdb062597241fd1ff599b123e4142f9092ed5b8b0d85d84a4222"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjr0C4k.woff",
+    "file": "assets/a00e3a2b7a4ff391c04d989e9852e7fcc103c4281463de649e8e0a53109debba.woff",
+    "bytes": 71144,
+    "sha256": "a00e3a2b7a4ff391c04d989e9852e7fcc103c4281463de649e8e0a53109debba"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjr0C4n.ttf",
+    "file": "assets/4eed6cc6d678759d7ed697e78e521f798efba5ff47d0fbc08e40511618aea6a4.ttf",
+    "bytes": 122264,
+    "sha256": "4eed6cc6d678759d7ed697e78e521f798efba5ff47d0fbc08e40511618aea6a4"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjaVI.woff2",
+    "file": "assets/97c3c09a8f098280e62c114a695dbc3573ea59cafa22d11d1077c5f075623af8.woff2",
+    "bytes": 57184,
+    "sha256": "97c3c09a8f098280e62c114a695dbc3573ea59cafa22d11d1077c5f075623af8"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjaVQ.woff",
+    "file": "assets/5ef52ff5248c54e04914cb9e6bb76345aa5473b2daf418793d3617e5aafd1535.woff",
+    "bytes": 72132,
+    "sha256": "5ef52ff5248c54e04914cb9e6bb76345aa5473b2daf418793d3617e5aafd1535"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk0ZjaVc.ttf",
+    "file": "assets/16bfcc73cb096970989ba59ef550f0b2cee0eaef314d08b76e47a9bc0ed956a1.ttf",
+    "bytes": 127720,
+    "sha256": "16bfcc73cb096970989ba59ef550f0b2cee0eaef314d08b76e47a9bc0ed956a1"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkaVI.woff2",
+    "file": "assets/859a11c4f16c3d0a63e6966a1c0b1c42590ac0b2af05bb695292cf97d1d426b7.woff2",
+    "bytes": 59148,
+    "sha256": "859a11c4f16c3d0a63e6966a1c0b1c42590ac0b2af05bb695292cf97d1d426b7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkaVQ.woff",
+    "file": "assets/9b76c51273a0b45e54ff63789156056d575412878094f18be68f79d63b4d3a0f.woff",
+    "bytes": 74684,
+    "sha256": "9b76c51273a0b45e54ff63789156056d575412878094f18be68f79d63b4d3a0f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk5hkaVc.ttf",
+    "file": "assets/0f568402dec9731d448210a502e822307d7a62e281a4235265838606e70f7c5f.ttf",
+    "bytes": 127700,
+    "sha256": "0f568402dec9731d448210a502e822307d7a62e281a4235265838606e70f7c5f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVI.woff2",
+    "file": "assets/7fcff25d011285e3889241aff416091b9b92b091ed14ffe94e21f469815044ef.woff2",
+    "bytes": 59248,
+    "sha256": "7fcff25d011285e3889241aff416091b9b92b091ed14ffe94e21f469815044ef"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVQ.woff",
+    "file": "assets/6d2bf14e6c68500fd0ba0631d924917ad6b022cab12640fe3083244b2a217bc9.woff",
+    "bytes": 74540,
+    "sha256": "6d2bf14e6c68500fd0ba0631d924917ad6b022cab12640fe3083244b2a217bc9"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkaVc.ttf",
+    "file": "assets/1bc0594a83762b2c25d38915a34464b7fec6088298ca22d151757bf98d6700ec.ttf",
+    "bytes": 127392,
+    "sha256": "1bc0594a83762b2c25d38915a34464b7fec6088298ca22d151757bf98d6700ec"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk_RkaVI.woff2",
+    "file": "assets/f227df06924990f274780051edbc5086bf802e84a43292f186311da30fa6e80b.woff2",
+    "bytes": 59604,
+    "sha256": "f227df06924990f274780051edbc5086bf802e84a43292f186311da30fa6e80b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk_RkaVQ.woff",
+    "file": "assets/f736251bc8f4dfb030a7a842dc3a7b67f2c818c30340577ae033e6741d4ec8df.woff",
+    "bytes": 74908,
+    "sha256": "f736251bc8f4dfb030a7a842dc3a7b67f2c818c30340577ae033e6741d4ec8df"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk_RkaVc.ttf",
+    "file": "assets/32c78cc0077c01b5222d45980f00481dbf9420f6275e10f83913a3721376d959.ttf",
+    "bytes": 127580,
+    "sha256": "32c78cc0077c01b5222d45980f00481dbf9420f6275e10f83913a3721376d959"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjaVI.woff2",
+    "file": "assets/fc4ea81878162eed2409518349fbcbdf681fd25bab206bcac7bbc1120260d24c.woff2",
+    "bytes": 59464,
+    "sha256": "fc4ea81878162eed2409518349fbcbdf681fd25bab206bcac7bbc1120260d24c"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjaVQ.woff",
+    "file": "assets/715fb2155cd498e2175bc7bb5d560ced4db2a71625f5766ae33c08126548d9ce.woff",
+    "bytes": 74616,
+    "sha256": "715fb2155cd498e2175bc7bb5d560ced4db2a71625f5766ae33c08126548d9ce"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkxhjaVc.ttf",
+    "file": "assets/ff4fdc11204e0edd14e9a0bb6c374b847a9093b0ec2c16702e03afca79ac4ef7.ttf",
+    "bytes": 127548,
+    "sha256": "ff4fdc11204e0edd14e9a0bb6c374b847a9093b0ec2c16702e03afca79ac4ef7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjaVI.woff2",
+    "file": "assets/c3ed412a70f9e1641a03e2a7abb40d02a0e29b52c1dd30774e904a17f4fda77b.woff2",
+    "bytes": 56744,
+    "sha256": "c3ed412a70f9e1641a03e2a7abb40d02a0e29b52c1dd30774e904a17f4fda77b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjaVQ.woff",
+    "file": "assets/069a2a8d66c8e55aacff47729f6f53e43bcbb00b1da1a00db6deb64318c11b35.woff",
+    "bytes": 71640,
+    "sha256": "069a2a8d66c8e55aacff47729f6f53e43bcbb00b1da1a00db6deb64318c11b35"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0RkyFjaVc.ttf",
+    "file": "assets/6d3884d0d57c1b67e9c50c54eca7b69c535c114e76bd7a9cfda0258588185553.ttf",
+    "bytes": 127156,
+    "sha256": "6d3884d0d57c1b67e9c50c54eca7b69c535c114e76bd7a9cfda0258588185553"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4i.woff2",
+    "file": "assets/118fe6135ef3a630ae3f51b3185f12a80f35392aa047ca370617325ad9b99b2f.woff2",
+    "bytes": 54340,
+    "sha256": "118fe6135ef3a630ae3f51b3185f12a80f35392aa047ca370617325ad9b99b2f"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4k.woff",
+    "file": "assets/a5e0231dc766d482a977e9cdd931bf26eb1cc1d19617bfe33600fdda94602437.woff",
+    "bytes": 68664,
+    "sha256": "a5e0231dc766d482a977e9cdd931bf26eb1cc1d19617bfe33600fdda94602437"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsg-1y4n.ttf",
+    "file": "assets/75367e6da7d914eaed87883ba51b2a2b5816b5cdbb39f96ec5c81a5b032bfd5a.ttf",
+    "bytes": 122132,
+    "sha256": "75367e6da7d914eaed87883ba51b2a2b5816b5cdbb39f96ec5c81a5b032bfd5a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4i.woff2",
+    "file": "assets/5362828de31d456c9c9ec77e3c1b4ba0e4dd35f25537d6fcbf0474b4ebdc7f0d.woff2",
+    "bytes": 56264,
+    "sha256": "5362828de31d456c9c9ec77e3c1b4ba0e4dd35f25537d6fcbf0474b4ebdc7f0d"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4k.woff",
+    "file": "assets/808cd82064c7da0ed45fa59bb87f60802b382e578e2cc9ddf08cc696960f843b.woff",
+    "bytes": 70652,
+    "sha256": "808cd82064c7da0ed45fa59bb87f60802b382e578e2cc9ddf08cc696960f843b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsgH1y4n.ttf",
+    "file": "assets/733eb93b167e6d45de09aa768f6c0355647c2c26f5416dbc7407a08ed41e81c6.ttf",
+    "bytes": 122060,
+    "sha256": "733eb93b167e6d45de09aa768f6c0355647c2c26f5416dbc7407a08ed41e81c6"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4i.woff2",
+    "file": "assets/b86ed2f4dc37c50ae2f8b45904acd16d4190962c5a73e0a0613168cd7b073fb3.woff2",
+    "bytes": 54736,
+    "sha256": "b86ed2f4dc37c50ae2f8b45904acd16d4190962c5a73e0a0613168cd7b073fb3"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4k.woff",
+    "file": "assets/3fcdffc2afb2267ec32878d5dbca62e90df0d5fd3e2ceed703051455417e5681.woff",
+    "bytes": 69392,
+    "sha256": "3fcdffc2afb2267ec32878d5dbca62e90df0d5fd3e2ceed703051455417e5681"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgshZ1y4n.ttf",
+    "file": "assets/8e325b2fc46c5f9ca4f8d9bde772b0f46fc7cbfbff6bc19c9570d2cd965b0954.ttf",
+    "bytes": 122536,
+    "sha256": "8e325b2fc46c5f9ca4f8d9bde772b0f46fc7cbfbff6bc19c9570d2cd965b0954"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4i.woff2",
+    "file": "assets/e8a8fcbba6ed51b279574da5cc869d45b8382800b2818cccb76914c08a253e3a.woff2",
+    "bytes": 55980,
+    "sha256": "e8a8fcbba6ed51b279574da5cc869d45b8382800b2818cccb76914c08a253e3a"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4k.woff",
+    "file": "assets/c2121629a19deede01305fcb08bceca13180dccc1ea9c2482928ac965b7d48c8.woff",
+    "bytes": 70520,
+    "sha256": "c2121629a19deede01305fcb08bceca13180dccc1ea9c2482928ac965b7d48c8"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsiH0C4n.ttf",
+    "file": "assets/afdae82811cf046213e1f65db56ffd21e01a7fb0e5d6194c34717df15535338b.ttf",
+    "bytes": 122104,
+    "sha256": "afdae82811cf046213e1f65db56ffd21e01a7fb0e5d6194c34717df15535338b"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4i.woff2",
+    "file": "assets/8858584bfddb12f946a11a8b9cc6f71a4092a2424a5f90678dc6f59a95b59b69.woff2",
+    "bytes": 56200,
+    "sha256": "8858584bfddb12f946a11a8b9cc6f71a4092a2424a5f90678dc6f59a95b59b69"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4k.woff",
+    "file": "assets/bb0f7ed88b00741288cfa77ef7e38f5750e9bbe43fda8e37871ad4f281b8d28c.woff",
+    "bytes": 70796,
+    "sha256": "bb0f7ed88b00741288cfa77ef7e38f5750e9bbe43fda8e37871ad4f281b8d28c"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0C4n.ttf",
+    "file": "assets/47ed1cfaa7ffca04a04ab850b2938fd52c09d1b44cfa3e2980878e166b0cbd87.ttf",
+    "bytes": 122116,
+    "sha256": "47ed1cfaa7ffca04a04ab850b2938fd52c09d1b44cfa3e2980878e166b0cbd87"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjr0C4i.woff2",
+    "file": "assets/602150b94ba79bb0e263c737e91d7c519287b39f4f65d4016be436aa7e71d7e7.woff2",
+    "bytes": 56496,
+    "sha256": "602150b94ba79bb0e263c737e91d7c519287b39f4f65d4016be436aa7e71d7e7"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjr0C4k.woff",
+    "file": "assets/768c7588ee6bbb7c05841c780c14177661b78db87358fed66a61e0745ba80db4.woff",
+    "bytes": 71136,
+    "sha256": "768c7588ee6bbb7c05841c780c14177661b78db87358fed66a61e0745ba80db4"
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjr0C4n.ttf",
+    "file": "assets/05f24e5e4d738b9f8e8643809ebed4800287d61a75d19ac2716f12b5d26279dd.ttf",
+    "bytes": 122264,
+    "sha256": "05f24e5e4d738b9f8e8643809ebed4800287d61a75d19ac2716f12b5d26279dd"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-includes/js/mediaelement/mejs-controls.svg",
+    "file": "assets/ad55816ac6c62f214e60a1913ff4f0215ab329034cbc7436a5514941449ca7b9.svg",
+    "bytes": 4598,
+    "sha256": "ad55816ac6c62f214e60a1913ff4f0215ab329034cbc7436a5514941449ca7b9"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/1-33458256-06b3-4f1a-a7c5-7f5080a13f97-512x512.jpg",
+    "bytes": 32665,
+    "file": "wp-content/uploads/2025/03/1-33458256-06b3-4f1a-a7c5-7f5080a13f97-512x512.jpg",
+    "sha256": "00d31ca1ad5c3e7e5042285ba165ea606864085cae89c374fe8246272bf9b914"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/2-4793857b-611f-4562-93b5-63b66b893ca4-512x512.jpg",
+    "bytes": 28057,
+    "file": "wp-content/uploads/2025/03/2-4793857b-611f-4562-93b5-63b66b893ca4-512x512.jpg",
+    "sha256": "d7185b47d6a4854e5ad6ed1d7251a546979e8801984b4adec3a3dcf133ec1abe"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/0-46d5e485-946c-4020-b88d-aa9eb19e0a12-512x512.jpg",
+    "bytes": 23563,
+    "file": "wp-content/uploads/2025/03/0-46d5e485-946c-4020-b88d-aa9eb19e0a12-512x512.jpg",
+    "sha256": "be349f39ae22a0380289f4a8ed8a338bb006bb40c50e63460eacaa8305e08c06"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/new-portrait-8-800x800-1-800x800.jpg",
+    "bytes": 108416,
+    "file": "wp-content/uploads/2025/03/new-portrait-8-800x800-1-800x800.jpg",
+    "sha256": "230efc715a88bf10f6949f9c48724c8ca25f9c8fc9a4255f9de4f770a7462f57"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/uploads/2025/03/new-portrait-7-800x800-1-800x800.jpg",
+    "bytes": 76574,
+    "file": "wp-content/uploads/2025/03/new-portrait-7-800x800-1-800x800.jpg",
+    "sha256": "2f98062507fa6739c91e8e0976c93639297c85a793437c1b4f56394dff3af95c"
+  },
+  {
+    "source": "https://cortesdesignworks.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+    "bytes": 1239,
+    "file": "assets/2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8.js",
+    "sha256": "2595496fe48df6fcf9b1bc57c29a744c121eb4dd11566466bc13d2e52e6bbcc8"
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/search/et-divi-dynamic-tb-123-tb-128-tb-124-late.css",
+    "file": "assets/e20ec4f842a20c8d1e6d4491434311e6e50d8eeadaa612211aa8db67f1196c2a.css",
+    "sha256": "e20ec4f842a20c8d1e6d4491434311e6e50d8eeadaa612211aa8db67f1196c2a",
+    "bytes": 26296
+  },
+  {
+    "source": "https://cortesdesignworks.com/wp-content/et-cache/search/et-divi-dynamic-tb-123-tb-128-tb-124.css",
+    "file": "assets/894c1cfa09157b7c831c4562395099a1fc08e59e7e8b075a3d45ef8a8cfa80aa.css",
+    "sha256": "894c1cfa09157b7c831c4562395099a1fc08e59e7e8b075a3d45ef8a8cfa80aa",
+    "bytes": 199652
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/128/et-core-unified-cpt-128.min.css?digest=7bb2374d0c31f23b238c605b7dc0b522",
+    "file": "assets/da5cabe6c7e4f08346946396bfc7b66dcd940e8e9c31e753b5de2fcd4f466051.css",
+    "sha256": "da5cabe6c7e4f08346946396bfc7b66dcd940e8e9c31e753b5de2fcd4f466051",
+    "bytes": 6711
+  },
+  {
+    "source": "https://b3959862.assetcdn.net/2.0/3959862/wp-content/et-cache/128/et-core-unified-cpt-deferred-128.min.css?digest=c09c142de87f0e0576325e18de42f883",
+    "file": "assets/b01c1aa20c611e87f3d044434d8406a569131205e466db223ddfa347f9bf3468.css",
+    "sha256": "b01c1aa20c611e87f3d044434d8406a569131205e466db223ddfa347f9bf3468",
+    "bytes": 8097
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuBWYMZ0.woff2",
+    "file": "assets/991b4b3015a6767ac6d9338714df336af310d5cd5ae79d5f7dcc42a1d3aa725a.woff2",
+    "sha256": "991b4b3015a6767ac6d9338714df336af310d5cd5ae79d5f7dcc42a1d3aa725a",
+    "bytes": 109092
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuBWYMZg.ttf",
+    "file": "assets/5b717029a2c4cfca2167e97be1157edb24151591e5ec96eb484745c392817a7a.ttf",
+    "sha256": "5b717029a2c4cfca2167e97be1157edb24151591e5ec96eb484745c392817a7a",
+    "bytes": 327260
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuBWYMZs.woff",
+    "file": "assets/9d43e32681b6823f7365316de25e7823b35a726640f37291987fb7b91f3288a9.woff",
+    "sha256": "9d43e32681b6823f7365316de25e7823b35a726640f37291987fb7b91f3288a9",
+    "bytes": 140892
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZ0.woff2",
+    "file": "assets/0bb8cf86a062a83ab875508f99c665ab3fc0fab0330301db3613a4a09d56c971.woff2",
+    "sha256": "0bb8cf86a062a83ab875508f99c665ab3fc0fab0330301db3613a4a09d56c971",
+    "bytes": 112060
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf",
+    "file": "assets/eec66af7f2337bd34fe6e801cf92ededcb57a20c0d7bc40a61d4eefcbe3dd40c.ttf",
+    "sha256": "eec66af7f2337bd34fe6e801cf92ededcb57a20c0d7bc40a61d4eefcbe3dd40c",
+    "bytes": 327324
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZs.woff",
+    "file": "assets/54efb38d859ccdb468c1b6662086644700b9974e33ec12695ddfcb9d937fef26.woff",
+    "sha256": "54efb38d859ccdb468c1b6662086644700b9974e33ec12695ddfcb9d937fef26",
+    "bytes": 144216
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyfMZ0.woff2",
+    "file": "assets/c819fa30a66cb741f92f5efeadeda572aea35c6d1bcdfb4944160cb94f2423f5.woff2",
+    "sha256": "c819fa30a66cb741f92f5efeadeda572aea35c6d1bcdfb4944160cb94f2423f5",
+    "bytes": 110108
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyfMZg.ttf",
+    "file": "assets/1be2b11bc5c1e0f78deeeb4e8049b2f5cca9c476b77bb1912aac748ba4a37312.ttf",
+    "sha256": "1be2b11bc5c1e0f78deeeb4e8049b2f5cca9c476b77bb1912aac748ba4a37312",
+    "bytes": 325604
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyfMZs.woff",
+    "file": "assets/45ae932ce87e620269ab5465a601698183ff1931a5b58b2243e6253fdbf90d79.woff",
+    "sha256": "45ae932ce87e620269ab5465a601698183ff1931a5b58b2243e6253fdbf90d79",
+    "bytes": 141364
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZ0.woff2",
+    "file": "assets/2f1d6b087793b04e2b40bf7a3aafb87efbf7f46f94d17771533ade3404e8874e.woff2",
+    "sha256": "2f1d6b087793b04e2b40bf7a3aafb87efbf7f46f94d17771533ade3404e8874e",
+    "bytes": 112444
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+    "file": "assets/b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c.ttf",
+    "sha256": "b37284b5701b6b168dfc770aa1a4ac492106422fd3ba76bc7641e37434e8019c",
+    "bytes": 326468
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZs.woff",
+    "file": "assets/52026705fdc61b964e77937b199b9888c8200281b81cffff648c54f8d9e98e79.woff",
+    "sha256": "52026705fdc61b964e77937b199b9888c8200281b81cffff648c54f8d9e98e79",
+    "bytes": 144052
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZ0.woff2",
+    "file": "assets/46aee58cf273df3edbb19e44db66de5a87106fe641f57e08573e62688757a003.woff2",
+    "sha256": "46aee58cf273df3edbb19e44db66de5a87106fe641f57e08573e62688757a003",
+    "bytes": 112048
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+    "file": "assets/e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7.ttf",
+    "sha256": "e7a1aaf7eda9f2fad4131725fa556265ec75ca7b2d756260173a040363e8d4f7",
+    "bytes": 326048
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZs.woff",
+    "file": "assets/b79b32fd5e17c45f0cd249c57f700fed6f4fbb4c03cb41b81e828feb6f37a788.woff",
+    "sha256": "b79b32fd5e17c45f0cd249c57f700fed6f4fbb4c03cb41b81e828feb6f37a788",
+    "bytes": 143564
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZ0.woff2",
+    "file": "assets/7e20235ba5e416c6ec0a1ffc872f72d9389a22a416ac898f7b15ab6574edb0e0.woff2",
+    "sha256": "7e20235ba5e416c6ec0a1ffc872f72d9389a22a416ac898f7b15ab6574edb0e0",
+    "bytes": 111640
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+    "file": "assets/8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63.ttf",
+    "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63",
+    "bytes": 325304
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZs.woff",
+    "file": "assets/cf284b991a1962d8b7d86a1ca33aba06cd8db65156fca8bd79eff21b800fc53e.woff",
+    "sha256": "cf284b991a1962d8b7d86a1ca33aba06cd8db65156fca8bd79eff21b800fc53e",
+    "bytes": 142940
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyeMZ0.woff2",
+    "file": "assets/9312da60ac87bd762199130de2701dabef638cd52e1498e788ca05803d520ac1.woff2",
+    "sha256": "9312da60ac87bd762199130de2701dabef638cd52e1498e788ca05803d520ac1",
+    "bytes": 107036
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyeMZg.ttf",
+    "file": "assets/3428fd01a45310781cfc06d8957c5485de2432132b405ebe6e53efec0719c229.ttf",
+    "sha256": "3428fd01a45310781cfc06d8957c5485de2432132b405ebe6e53efec0719c229",
+    "bytes": 325028
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyeMZs.woff",
+    "file": "assets/e368668b7031d02908ffa2319c7dba1e72b6b512cd9c89c40716765c2ffe374c.woff",
+    "sha256": "e368668b7031d02908ffa2319c7dba1e72b6b512cd9c89c40716765c2ffe374c",
+    "bytes": 137864
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZ0.woff2",
+    "file": "assets/21ab4e91a62b1c86daf7bda3818f8cf0721f91cd664a9d135923c1ed6b694e90.woff2",
+    "sha256": "21ab4e91a62b1c86daf7bda3818f8cf0721f91cd664a9d135923c1ed6b694e90",
+    "bytes": 108656
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+    "file": "assets/1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba.ttf",
+    "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba",
+    "bytes": 324820
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZs.woff",
+    "file": "assets/f392661e28a31a00950592090657e66058c2918f89a2592637502c9f83d25a65.woff",
+    "sha256": "f392661e28a31a00950592090657e66058c2918f89a2592637502c9f83d25a65",
+    "bytes": 139540
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZ0.woff2",
+    "file": "assets/f0fe268d2612355da65ae5da244cec99ab63d5bdeb08b35f7c6af38ec524f1c7.woff2",
+    "sha256": "f0fe268d2612355da65ae5da244cec99ab63d5bdeb08b35f7c6af38ec524f1c7",
+    "bytes": 110588
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf",
+    "file": "assets/d0f4bc7faca468376e3db9b5e57afcdc2192134c9ac82a9511f32767b56853a4.ttf",
+    "sha256": "d0f4bc7faca468376e3db9b5e57afcdc2192134c9ac82a9511f32767b56853a4",
+    "bytes": 325748
+  },
+  {
+    "source": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZs.woff",
+    "file": "assets/bf420341c5659a00eccfb8f5bf26539975afebe789afb28763798e92d6b8d902.woff",
+    "sha256": "bf420341c5659a00eccfb8f5bf26539975afebe789afb28763798e92d6b8d902",
+    "bytes": 142172
+  }
+]

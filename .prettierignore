@@ -30,3 +30,7 @@ playwright-report
 .DS_Store
 *.pem
 DEPENDABOT.md
+
+# Captured Cortes documents and byte-identical vendor assets
+cortes/site
+cortes/evidence
