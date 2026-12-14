@@ -36,7 +36,7 @@ export default function SupportingOrgDisclosure() {
   return (
     <div>
       <p className={p}>
-        {siteConfig.name} participates in the free website program run by{' '}
+        This website is hosted by{' '}
         <a
           href={siteConfig.supportedBy.url}
           className="text-[#0062cc] underline"
@@ -46,9 +46,8 @@ export default function SupportingOrgDisclosure() {
           {supporter}
         </a>
         , a US 501(c)(3) nonprofit that provides websites, domain management and related
-        infrastructure to charitable organizations at no cost. This site is built from a template{' '}
-        {supporter} maintains and is published as a set of static files — there is no application
-        server, database or user account system behind it.
+        infrastructure. It is published as a set of static files — there is no application server,
+        database or user account system behind it.
       </p>
 
       <p className={p}>
@@ -122,9 +121,8 @@ export default function SupportingOrgDisclosure() {
       </ul>
 
       <p className={p}>
-        {supporter}&apos;s own policies govern its separate services, including the supporter and
-        volunteer accounts on its hub. Those are linked in the footer of this site and are distinct
-        from this policy, which covers {siteConfig.name} and this website only.
+        {supporter}&apos;s own policies govern its separate services. This policy covers{' '}
+        {siteConfig.name} and this website only.
       </p>
     </div>
   )
