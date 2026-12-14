@@ -17,7 +17,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { contentRegion } from './ffc-wrap-policy-pages.mjs'
+import { clearCurrentMenu, contentRegion } from './ffc-wrap-policy-pages.mjs'
 
 export const NOT_FOUND_MARKER = 'ffc-site-404'
 
@@ -31,7 +31,7 @@ export function build404(shellHtml, basePath = '') {
     `text-align:center;line-height:1.7"><h1>Page Not Found</h1>` +
     `<p>Oops! The page you’re looking for doesn’t exist. Let’s get you back on track.</p>` +
     `<p><a class="et_pb_button" href="./">Back Home</a></p></div>`
-  let out = shell.slice(0, region[0]) + block + shell.slice(region[1])
+  let out = clearCurrentMenu(shell.slice(0, region[0]) + block + shell.slice(region[1]))
   out = out.replace(/<title[^>]*>[\s\S]*?<\/title>/i, () => '<title>Page not found</title>')
   out = out.replace(/<link\b[^>]*rel=["']canonical["'][^>]*>/gi, '')
   out = out.replace(
