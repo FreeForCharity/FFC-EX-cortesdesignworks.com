@@ -119,7 +119,7 @@ function stripUntilStable(html, re) {
 }
 
 const URL_ATTRS =
-  /(\s(?:src|href|poster|action|data-src|data-bg|data-background|data-lazy-src)=)(["'])([^"']*)\2/gi;
+  /(\s(?:src|href|poster|action|data-src|data-bg|data-background|data-lazy-src|data-wphbdelayedstyle)=)(["'])([^"']*)\2/gi;
 const SRCSET_ATTRS = /(\s(?:srcset|data-srcset|data-lazy-srcset)=)(["'])([^"']*)\2/gi;
 
 /** Prefix a document-relative URL with `up`; leave absolute, root, fragment and scheme URLs. */
@@ -155,6 +155,13 @@ export function liftRelativeUrls(html, depth) {
     )
     .replace(/(\sstyle=)(?:"([^"]*)"|'([^']*)')/gi, (m, a, dq, sq) =>
       dq !== undefined ? `${a}"${liftCssUrls(dq, up)}"` : `${a}'${liftCssUrls(sq, up)}'`,
+    )
+    // JSON-escaped document-relative paths in inline scripts (Divi's late
+    // dynamic CSS loader: ".\/wp-content\/et-cache\/..."). Only this exact
+    // quoted-string shape, so no other script text is touched.
+    .replace(
+      /(["'])\.\\\/(?=(?:wp-content|wp-includes|_ffc-assets)\\\/)/g,
+      (m, q) => q + up.replace(/\//g, '\\/'),
     );
 }
 

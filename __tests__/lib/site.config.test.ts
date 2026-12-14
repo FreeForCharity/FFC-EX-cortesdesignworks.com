@@ -217,7 +217,10 @@ describe('siteConfig.pending contract', () => {
   })
 
   it('has a fixed, non-empty placeholder text', () => {
-    expect(PENDING_TEXT).toBe('Awaiting information from the charity')
+    // Cortes Design Works is a business, not a charity, and publishes no
+    // contact email by choice, so the template's "Awaiting information from
+    // the charity" wording would be untrue here.
+    expect(PENDING_TEXT).toBe('Not published yet')
   })
 
   // The template itself lists nothing pending, so the fork-style states are

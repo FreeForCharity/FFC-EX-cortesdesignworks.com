@@ -66,7 +66,9 @@ export type PendingField =
   | 'volunteerUrl'
 
 /** Visible text shown in place of a pending field. */
-export const PENDING_TEXT = 'Awaiting information from the charity'
+// Site-specific: this is a business, not a charity, and it publishes no
+// contact email by choice (template default: 'Awaiting information from the charity').
+export const PENDING_TEXT = 'Not published yet'
 
 export type SiteConfig = {
   /** Display name of the charity (used in titles, OG/Twitter cards). */
