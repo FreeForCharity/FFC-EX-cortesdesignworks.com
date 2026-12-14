@@ -177,6 +177,17 @@ function liftCssUrls(css, up) {
   );
 }
 
+/** The shell is the home page, so its menu marks Home as the current page. */
+export function clearCurrentMenu(html) {
+  return String(html).replace(/\bclass=(["'])([^"']*)\1/gi, (m, q, cls) => {
+    const kept = cls
+      .split(/\s+/)
+      .filter((c) => c && !/^(current-menu-item|current_page_item|current-menu-ancestor|current-menu-parent|current_page_parent|current_page_ancestor)$/.test(c))
+      .join(' ');
+    return kept === cls.trim().replace(/\s+/g, ' ') ? m : `class=${q}${kept}${q}`;
+  });
+}
+
 function titleOf(html) {
   const m = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(String(html));
   return m ? m[1].trim() : null;
@@ -201,6 +212,7 @@ export function wrapPolicyPage(shellHtml, policyHtml, route, depthOverride) {
     liftRelativeUrls(shell.slice(0, region[0]), depth) +
     block +
     liftRelativeUrls(shell.slice(region[1]), depth);
+  out = clearCurrentMenu(out);
   const title = titleOf(policyHtml);
   if (title) out = out.replace(/<title[^>]*>[\s\S]*?<\/title>/i, () => `<title>${title}</title>`);
   // The shell is the home page: its canonical and description describe `/`.
