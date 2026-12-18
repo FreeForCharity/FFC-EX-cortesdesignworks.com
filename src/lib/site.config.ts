@@ -207,7 +207,7 @@ export const siteConfig: SiteConfig = {
     'Discover how personalized floor plan designs can revolutionize your workspace, enhancing both functionality and aesthetics for your business. At Cortes Desi ...',
   shortDescription:
     'Discover how personalized floor plan designs can revolutionize your workspace, enhancing both functionality and aesthetics for your business. At Cortes Desi ...',
-  url: 'https://freeforcharity.github.io',
+  url: 'https://cortesdesignworks.com',
   twitterHandle: '',
   contactEmail: '',
   keywords: ['Cortes Design Works'],
